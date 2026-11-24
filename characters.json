@@ -1,4 +1,37 @@
 [
+  {
+    "slug": "hyokoku-no-fu",
+    "titleJa": "氷刻ノ譜",
+    "titleEn": "Score Carved in Ice",
+    "genre": "和楽器ポップ",
+    "mood": [
+      "雪の夜の静けさ",
+      "凍らせた気持ち",
+      "揺れても崩れない"
+    ],
+    "energy": "84 BPM",
+    "colors": [
+      "紺",
+      "深青緑",
+      "金",
+      "雪白",
+      "黄土"
+    ],
+    "summary": "氷室 律（ひむろ りつ）は、雪深い山あいの町で冬至の夜に「冬送り」の独奏をつとめる三味線弾き。一音も狂わず表情も変えずに弾き切ることから「氷の撥」と呼ばれる。気持ちを音に乗せると手が震えて崩れ、弱い弾き手だと見抜かれるのが怖くて、弾く前に気持ちを凍らせてきた。譜面の余白に今の気持ちを一語ずつ書き、一曲に一か所だけ気持ちを乗せてよい場所を自分で選ぶ。",
+    "profile": {
+      "characterName": "氷室 律",
+      "romanization": "Himuro Ritsu",
+      "sex": "女",
+      "age": "17歳前後に見える（創作設定）",
+      "role": "冬送りの独奏をつとめる三味線弾き",
+      "centralProblem": "気持ちを音に乗せると手が震えて崩れ、弱い弾き手だと見抜かれるのが怖くて、気持ちを凍らせて譜面どおりだけを弾く",
+      "desiredChange": "気持ちに名前をつけ、一曲に一か所だけ気持ちを乗せる場所を自分で選ぶ"
+    },
+    "profileSheet": "assets/charsheets/hyokoku-no-fu/profile.png",
+    "profilePreview": "assets/charsheets/hyokoku-no-fu/profile-preview.jpg",
+    "simpleSheet": "assets/charsheets/hyokoku-no-fu/simple.png",
+    "simplePreview": "assets/charsheets/hyokoku-no-fu/simple-preview.jpg"
+  },
  {
   "slug": "hakuen-zankou",
   "titleJa": "白焔残光",
