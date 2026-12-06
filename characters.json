@@ -1,1423 +1,1456 @@
 [
-  {
-    "slug": "rinkai-no-borei",
-    "titleJa": "臨界の亡霊",
-    "titleEn": "Ghost of the Breaking Point",
-    "genre": "アニメOP風",
-    "mood": [
-      "疾走",
-      "不敵",
-      "全力の一閃"
-    ],
-    "energy": "145 BPM",
-    "colors": [
-      "紺",
-      "金",
-      "茜",
-      "夕空",
-      "栗色"
-    ],
-    "summary": "日向 茜音（ひなた あかね）は、現代の港町で夕暮れどきに出る怪異を斬る「暮番」の剣士。どんな相手にも八分の力で、笑ったまま勝つことから「八分」と呼ばれる。全力を出して負けたら、それが自分の限界になるのが怖くて、いつも二割を残してきた。この一振りに何を乗せるかを先に決めて声に出し、準備した手順どおりに全部を乗せる。",
-    "profile": {
-      "characterName": "日向 茜音",
-      "romanization": "Hinata Akane",
-      "sex": "女",
-      "age": "17歳前後に見える（創作設定）",
-      "role": "夕暮れの怪異を斬る暮番の剣士",
-      "centralProblem": "全力を出して負けたら、それが自分の限界になるのが怖くて、いつも二割を残して戦う",
-      "desiredChange": "この一振りに何を乗せるかを先に決めて声に出し、準備した手順どおりに全部を乗せる"
-    },
-    "profileSheet": "assets/charsheets/rinkai-no-borei/profile.png",
-    "profilePreview": "assets/charsheets/rinkai-no-borei/profile-preview.jpg",
-    "simpleSheet": "assets/charsheets/rinkai-no-borei/simple.png",
-    "simplePreview": "assets/charsheets/rinkai-no-borei/simple-preview.jpg"
+ {
+  "slug": "shiragiku-zanka",
+  "titleJa": "白菊斬華",
+  "titleEn": "Severed Bloom of the White Chrysanthemum",
+  "genre": "和楽器ロック",
+  "mood": [
+   "静かな夕暮れが死線に変わる",
+   "白い花と冷たい鋼",
+   "抜刀の一瞬"
+  ],
+  "energy": "175 BPM",
+  "colors": [
+   "墨",
+   "紺",
+   "緋",
+   "蒼",
+   "白"
+  ],
+  "summary": "小夜（さよ）は、生まれつきの赤と青の目のせいで「鬼の子」と忌み嫌われ、故郷を焼かれた旅の剣士。生き延びるために刀を握り、いつしか抜刀の達人として恐れられるようになった。夕暮れの辻堂で道端の白い野菊に触れ、平穏な暮らしに憧れた瞬間、賞金目当ての刺客に襲われる。平穏を願いながらも、刀を振るう瞬間にしか命の熱を感じられない自分を抱えたまま、ひとり街道を歩いていく。",
+  "profile": {
+   "characterName": "小夜",
+   "romanization": "Sayo",
+   "sex": "女",
+   "age": "18歳前後に見える（創作設定）",
+   "role": "旅の剣士・抜刀の達人",
+   "centralProblem": "平穏を願う心と、人を斬るために研ぎ澄まされた太刀筋が決して交わらない",
+   "desiredChange": "刺客を斬り伏せたあとも、迷いを抱えたまま自分の道を歩き続ける"
   },
-  {
-    "slug": "hyokoku-no-fu",
-    "titleJa": "氷刻ノ譜",
-    "titleEn": "Score Carved in Ice",
-    "genre": "和楽器ポップ",
-    "mood": [
-      "雪の夜の静けさ",
-      "凍らせた気持ち",
-      "揺れても崩れない"
-    ],
-    "energy": "84 BPM",
-    "colors": [
-      "紺",
-      "深青緑",
-      "金",
-      "雪白",
-      "黄土"
-    ],
-    "summary": "氷室 律（ひむろ りつ）は、雪深い山あいの町で冬至の夜に「冬送り」の独奏をつとめる三味線弾き。一音も狂わず表情も変えずに弾き切ることから「氷の撥」と呼ばれる。気持ちを音に乗せると手が震えて崩れ、弱い弾き手だと見抜かれるのが怖くて、弾く前に気持ちを凍らせてきた。譜面の余白に今の気持ちを一語ずつ書き、一曲に一か所だけ気持ちを乗せてよい場所を自分で選ぶ。",
-    "profile": {
-      "characterName": "氷室 律",
-      "romanization": "Himuro Ritsu",
-      "sex": "女",
-      "age": "17歳前後に見える（創作設定）",
-      "role": "冬送りの独奏をつとめる三味線弾き",
-      "centralProblem": "気持ちを音に乗せると手が震えて崩れ、弱い弾き手だと見抜かれるのが怖くて、気持ちを凍らせて譜面どおりだけを弾く",
-      "desiredChange": "気持ちに名前をつけ、一曲に一か所だけ気持ちを乗せる場所を自分で選ぶ"
-    },
-    "profileSheet": "assets/charsheets/hyokoku-no-fu/profile.png",
-    "profilePreview": "assets/charsheets/hyokoku-no-fu/profile-preview.jpg",
-    "simpleSheet": "assets/charsheets/hyokoku-no-fu/simple.png",
-    "simplePreview": "assets/charsheets/hyokoku-no-fu/simple-preview.jpg"
+  "profileSheet": "assets/charsheets/shiragiku-zanka/profile.png",
+  "profilePreview": "assets/charsheets/shiragiku-zanka/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/shiragiku-zanka/simple.png",
+  "simplePreview": "assets/charsheets/shiragiku-zanka/simple-preview.jpg"
+ },
+ {
+  "slug": "rinkai-no-borei",
+  "titleJa": "臨界の亡霊",
+  "titleEn": "Ghost of the Breaking Point",
+  "genre": "アニメOP風",
+  "mood": [
+   "疾走",
+   "不敵",
+   "全力の一閃"
+  ],
+  "energy": "145 BPM",
+  "colors": [
+   "紺",
+   "金",
+   "茜",
+   "夕空",
+   "栗色"
+  ],
+  "summary": "日向 茜音（ひなた あかね）は、現代の港町で夕暮れどきに出る怪異を斬る「暮番」の剣士。どんな相手にも八分の力で、笑ったまま勝つことから「八分」と呼ばれる。全力を出して負けたら、それが自分の限界になるのが怖くて、いつも二割を残してきた。この一振りに何を乗せるかを先に決めて声に出し、準備した手順どおりに全部を乗せる。",
+  "profile": {
+   "characterName": "日向 茜音",
+   "romanization": "Hinata Akane",
+   "sex": "女",
+   "age": "17歳前後に見える（創作設定）",
+   "role": "夕暮れの怪異を斬る暮番の剣士",
+   "centralProblem": "全力を出して負けたら、それが自分の限界になるのが怖くて、いつも二割を残して戦う",
+   "desiredChange": "この一振りに何を乗せるかを先に決めて声に出し、準備した手順どおりに全部を乗せる"
   },
-  {
-    "slug": "hakuen-zankou",
-    "titleJa": "白焔残光",
-    "titleEn": "Afterglow of the White Flame",
-    "genre": "和楽器ロック",
-    "mood": [
-      "冷たい静けさの下の熱",
-      "吹雪の一閃",
-      "守るための剣"
-    ],
-    "energy": "180 BPM",
-    "colors": [
-      "雪白",
-      "墨",
-      "金",
-      "紅",
-      "夜紺"
-    ],
-    "summary": "篝（かがり）は、かつて戦乱の地で刀を振るっていた元流れの剣士。いまは北の雪深い山里で、雪かきや薪割り、村の老牛の世話をして静かに暮らしている。人を斬るための剣しか持たない自分がここにいていいのか迷っていたが、牛を引いて登る雪の山道で異形「雪鬼」に襲われ、刀を抜いたとき、この力は温もりを守るために使えばいいと気づく。",
-    "profile": {
-      "characterName": "篝",
-      "romanization": "Kagari",
-      "sex": "女",
-      "age": "18歳前後に見える（創作設定）",
-      "role": "山里に住む元流れの剣士",
-      "centralProblem": "人を斬るための剣しか持たない自分が、穏やかな営みの中にいていいのかという迷い",
-      "desiredChange": "村の牛と暮らしを守るために刀を抜き、この力は温もりを守るために使えばいいと気づく"
-    },
-    "profileSheet": "assets/charsheets/hakuen-zankou/profile.png",
-    "profilePreview": "assets/charsheets/hakuen-zankou/profile-preview.jpg",
-    "simpleSheet": "assets/charsheets/hakuen-zankou/simple.png",
-    "simplePreview": "assets/charsheets/hakuen-zankou/simple-preview.jpg"
+  "profileSheet": "assets/charsheets/rinkai-no-borei/profile.png",
+  "profilePreview": "assets/charsheets/rinkai-no-borei/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/rinkai-no-borei/simple.png",
+  "simplePreview": "assets/charsheets/rinkai-no-borei/simple-preview.jpg"
+ },
+ {
+  "slug": "hyokoku-no-fu",
+  "titleJa": "氷刻ノ譜",
+  "titleEn": "Score Carved in Ice",
+  "genre": "和楽器ポップ",
+  "mood": [
+   "雪の夜の静けさ",
+   "凍らせた気持ち",
+   "揺れても崩れない"
+  ],
+  "energy": "84 BPM",
+  "colors": [
+   "紺",
+   "深青緑",
+   "金",
+   "雪白",
+   "黄土"
+  ],
+  "summary": "氷室 律（ひむろ りつ）は、雪深い山あいの町で冬至の夜に「冬送り」の独奏をつとめる三味線弾き。一音も狂わず表情も変えずに弾き切ることから「氷の撥」と呼ばれる。気持ちを音に乗せると手が震えて崩れ、弱い弾き手だと見抜かれるのが怖くて、弾く前に気持ちを凍らせてきた。譜面の余白に今の気持ちを一語ずつ書き、一曲に一か所だけ気持ちを乗せてよい場所を自分で選ぶ。",
+  "profile": {
+   "characterName": "氷室 律",
+   "romanization": "Himuro Ritsu",
+   "sex": "女",
+   "age": "17歳前後に見える（創作設定）",
+   "role": "冬送りの独奏をつとめる三味線弾き",
+   "centralProblem": "気持ちを音に乗せると手が震えて崩れ、弱い弾き手だと見抜かれるのが怖くて、気持ちを凍らせて譜面どおりだけを弾く",
+   "desiredChange": "気持ちに名前をつけ、一曲に一か所だけ気持ちを乗せる場所を自分で選ぶ"
   },
-  {
-    "slug": "fumikiru-issen",
-    "titleJa": "踏み斬る一閃",
-    "titleEn": "A Step Beyond",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "前進",
-      "疾走"
-    ],
-    "energy": "164 BPM",
-    "colors": [
-      "紅",
-      "濃紺",
-      "淡い青緑"
-    ],
-    "summary": "以前の敗北を思い出すたび足を引く剣士、燈花。安全な稽古で間合いを段階的に縮め、怖さを抱えたまま自分から前足を置く。",
-    "profile": {
-      "characterName": "燈花",
-      "romanization": "Toka",
-      "sex": "女",
-      "age": "20歳（創作設定）",
-      "role": "和風世界の剣士",
-      "centralProblem": "攻めに転じる瞬間に以前の敗北を思い出し、足を引いてしまう",
-      "desiredChange": "安全な稽古で距離を段階的に縮め、怖さが残るまま自分から踏み込める"
-    },
-    "profileSheet": "assets/charsheets/fumikiru-issen/profile.png",
-    "profilePreview": "assets/charsheets/fumikiru-issen/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/hyokoku-no-fu/profile.png",
+  "profilePreview": "assets/charsheets/hyokoku-no-fu/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/hyokoku-no-fu/simple.png",
+  "simplePreview": "assets/charsheets/hyokoku-no-fu/simple-preview.jpg"
+ },
+ {
+  "slug": "hakuen-zankou",
+  "titleJa": "白焔残光",
+  "titleEn": "Afterglow of the White Flame",
+  "genre": "和楽器ロック",
+  "mood": [
+   "冷たい静けさの下の熱",
+   "吹雪の一閃",
+   "守るための剣"
+  ],
+  "energy": "180 BPM",
+  "colors": [
+   "雪白",
+   "墨",
+   "金",
+   "紅",
+   "夜紺"
+  ],
+  "summary": "篝（かがり）は、かつて戦乱の地で刀を振るっていた元流れの剣士。いまは北の雪深い山里で、雪かきや薪割り、村の老牛の世話をして静かに暮らしている。人を斬るための剣しか持たない自分がここにいていいのか迷っていたが、牛を引いて登る雪の山道で異形「雪鬼」に襲われ、刀を抜いたとき、この力は温もりを守るために使えばいいと気づく。",
+  "profile": {
+   "characterName": "篝",
+   "romanization": "Kagari",
+   "sex": "女",
+   "age": "18歳前後に見える（創作設定）",
+   "role": "山里に住む元流れの剣士",
+   "centralProblem": "人を斬るための剣しか持たない自分が、穏やかな営みの中にいていいのかという迷い",
+   "desiredChange": "村の牛と暮らしを守るために刀を抜き、この力は温もりを守るために使えばいいと気づく"
   },
-  {
-    "slug": "seicho",
-    "titleJa": "青桃",
-    "titleEn": "Blue Sky, Peach Dawn",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "前進",
-      "疾走"
-    ],
-    "energy": "164 BPM",
-    "colors": [
-      "青",
-      "水色",
-      "桃"
-    ],
-    "summary": "澄羽は、他人の成果ばかり数え、自分が直せた動作を捨てて無闇に練習量を増やすという行き詰まりを抱える剣士。同じ条件で昨日と今日の動きを記録し、自分の小さな進歩を確かめる。",
-    "profile": {
-      "characterName": "澄羽",
-      "romanization": "Sumiha",
-      "sex": "女",
-      "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
-      "role": "比較による進歩の見失いを越えてゆく和風世界の剣士",
-      "centralProblem": "仲間の昇級を見るたび、自分だけ成長していないと思う",
-      "desiredChange": "同じ条件で昨日と今日の動きを記録し、自分の小さな進歩を確かめる"
-    },
-    "profileSheet": "assets/charsheets/seicho/profile.png",
-    "profilePreview": "assets/charsheets/seicho/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/hakuen-zankou/profile.png",
+  "profilePreview": "assets/charsheets/hakuen-zankou/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/hakuen-zankou/simple.png",
+  "simplePreview": "assets/charsheets/hakuen-zankou/simple-preview.jpg"
+ },
+ {
+  "slug": "fumikiru-issen",
+  "titleJa": "踏み斬る一閃",
+  "titleEn": "A Step Beyond",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "前進",
+   "疾走"
+  ],
+  "energy": "164 BPM",
+  "colors": [
+   "紅",
+   "濃紺",
+   "淡い青緑"
+  ],
+  "summary": "以前の敗北を思い出すたび足を引く剣士、燈花。安全な稽古で間合いを段階的に縮め、怖さを抱えたまま自分から前足を置く。",
+  "profile": {
+   "characterName": "燈花",
+   "romanization": "Toka",
+   "sex": "女",
+   "age": "20歳（創作設定）",
+   "role": "和風世界の剣士",
+   "centralProblem": "攻めに転じる瞬間に以前の敗北を思い出し、足を引いてしまう",
+   "desiredChange": "安全な稽古で距離を段階的に縮め、怖さが残るまま自分から踏み込める"
   },
-  {
-    "slug": "mayoi-zaki",
-    "titleJa": "迷い咲き",
-    "titleEn": "Bloom through Doubt",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "前進",
-      "疾走"
-    ],
-    "energy": "168 BPM",
-    "colors": [
-      "朱",
-      "橙",
-      "金",
-      "黒"
-    ],
-    "summary": "花緒は、複数の稽古先の長短を延々と比べ、どの門も叩けないという行き詰まりを抱える剣士。自分が譲れない基準で候補を絞り、迷いを残しながら一つを選ぶ。",
-    "profile": {
-      "characterName": "花緒",
-      "romanization": "Hanao",
-      "sex": "女",
-      "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
-      "role": "最高の選択への固執を越えてゆく和風世界の剣士",
-      "centralProblem": "別の道を選べばもっと良い結果だったと後悔するのが怖い",
-      "desiredChange": "自分が譲れない基準で候補を絞り、迷いを残しながら一つを選ぶ"
-    },
-    "profileSheet": "assets/charsheets/mayoi-zaki/profile.png",
-    "profilePreview": "assets/charsheets/mayoi-zaki/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/fumikiru-issen/profile.png",
+  "profilePreview": "assets/charsheets/fumikiru-issen/profile-preview.jpg"
+ },
+ {
+  "slug": "seicho",
+  "titleJa": "青桃",
+  "titleEn": "Blue Sky, Peach Dawn",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "前進",
+   "疾走"
+  ],
+  "energy": "164 BPM",
+  "colors": [
+   "青",
+   "水色",
+   "桃"
+  ],
+  "summary": "澄羽は、他人の成果ばかり数え、自分が直せた動作を捨てて無闇に練習量を増やすという行き詰まりを抱える剣士。同じ条件で昨日と今日の動きを記録し、自分の小さな進歩を確かめる。",
+  "profile": {
+   "characterName": "澄羽",
+   "romanization": "Sumiha",
+   "sex": "女",
+   "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
+   "role": "比較による進歩の見失いを越えてゆく和風世界の剣士",
+   "centralProblem": "仲間の昇級を見るたび、自分だけ成長していないと思う",
+   "desiredChange": "同じ条件で昨日と今日の動きを記録し、自分の小さな進歩を確かめる"
   },
-  {
-    "slug": "kurenai-no-yaiba",
-    "titleJa": "紅の刃",
-    "titleEn": "The Crimson Blade",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "前進",
-      "疾走"
-    ],
-    "energy": "156 BPM",
-    "colors": [
-      "青灰",
-      "濃紺",
-      "紅"
-    ],
-    "summary": "紅葉は、侮辱のたびに先に斬りかかり、相手の誘いへ入って守る位置を空けるという行き詰まりを抱える剣士。一度距離を取り、怒りの下の悔しさを言葉で認めて、守る目的に沿う動きを選ぶ。",
-    "profile": {
-      "characterName": "紅葉",
-      "romanization": "Momiji",
-      "sex": "女",
-      "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
-      "role": "挑発への衝動的な反応を越えてゆく和風世界の剣士",
-      "centralProblem": "侮辱に反応しなければ弱いと思われる",
-      "desiredChange": "一度距離を取り、怒りの下の悔しさを言葉で認めて、守る目的に沿う動きを選ぶ"
-    },
-    "profileSheet": "assets/charsheets/kurenai-no-yaiba/profile.png",
-    "profilePreview": "assets/charsheets/kurenai-no-yaiba/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/seicho/profile.png",
+  "profilePreview": "assets/charsheets/seicho/profile-preview.jpg"
+ },
+ {
+  "slug": "mayoi-zaki",
+  "titleJa": "迷い咲き",
+  "titleEn": "Bloom through Doubt",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "前進",
+   "疾走"
+  ],
+  "energy": "168 BPM",
+  "colors": [
+   "朱",
+   "橙",
+   "金",
+   "黒"
+  ],
+  "summary": "花緒は、複数の稽古先の長短を延々と比べ、どの門も叩けないという行き詰まりを抱える剣士。自分が譲れない基準で候補を絞り、迷いを残しながら一つを選ぶ。",
+  "profile": {
+   "characterName": "花緒",
+   "romanization": "Hanao",
+   "sex": "女",
+   "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
+   "role": "最高の選択への固執を越えてゆく和風世界の剣士",
+   "centralProblem": "別の道を選べばもっと良い結果だったと後悔するのが怖い",
+   "desiredChange": "自分が譲れない基準で候補を絞り、迷いを残しながら一つを選ぶ"
   },
-  {
-    "slug": "asu-wo-kire",
-    "titleJa": "明日を斬れ",
-    "titleEn": "Cut through Tomorrow",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "前進",
-      "疾走"
-    ],
-    "energy": "168 BPM",
-    "colors": [
-      "鮮紅",
-      "紺",
-      "青"
-    ],
-    "summary": "朱音は、まだ起きない展開を頭で何度も再生し、今日の稽古が止まるという行き詰まりを抱える剣士。心配を扱う時刻を決め、今は今日の動作へ戻る。",
-    "profile": {
-      "characterName": "朱音",
-      "romanization": "Akane",
-      "sex": "女",
-      "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
-      "role": "未来の心配による現在の停止を越えてゆく和風世界の剣士",
-      "centralProblem": "明日の試合の失敗や評価を想像して確かめずにはいられない",
-      "desiredChange": "心配を扱う時刻を決め、今は今日の動作へ戻る"
-    },
-    "profileSheet": "assets/charsheets/asu-wo-kire/profile.png",
-    "profilePreview": "assets/charsheets/asu-wo-kire/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/mayoi-zaki/profile.png",
+  "profilePreview": "assets/charsheets/mayoi-zaki/profile-preview.jpg"
+ },
+ {
+  "slug": "kurenai-no-yaiba",
+  "titleJa": "紅の刃",
+  "titleEn": "The Crimson Blade",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "前進",
+   "疾走"
+  ],
+  "energy": "156 BPM",
+  "colors": [
+   "青灰",
+   "濃紺",
+   "紅"
+  ],
+  "summary": "紅葉は、侮辱のたびに先に斬りかかり、相手の誘いへ入って守る位置を空けるという行き詰まりを抱える剣士。一度距離を取り、怒りの下の悔しさを言葉で認めて、守る目的に沿う動きを選ぶ。",
+  "profile": {
+   "characterName": "紅葉",
+   "romanization": "Momiji",
+   "sex": "女",
+   "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
+   "role": "挑発への衝動的な反応を越えてゆく和風世界の剣士",
+   "centralProblem": "侮辱に反応しなければ弱いと思われる",
+   "desiredChange": "一度距離を取り、怒りの下の悔しさを言葉で認めて、守る目的に沿う動きを選ぶ"
   },
-  {
-    "slug": "waga-michi-wo-yuku",
-    "titleJa": "我が道を逝く",
-    "titleEn": "My Path, My Resolve",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "前進",
-      "疾走"
-    ],
-    "energy": "160 BPM",
-    "colors": [
-      "薄生成り",
-      "青緑",
-      "朱",
-      "黒"
-    ],
-    "summary": "紗路は、旅の目的に役立つ助言まで反射的に拒み、確かめず難しい経路を選ぶという行き詰まりを抱える剣士。自分が大切にしたい目的を言葉にし、助言を自分で検討して必要なものを採用できる。",
-    "profile": {
-      "characterName": "紗路",
-      "romanization": "Saro",
-      "sex": "女",
-      "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
-      "role": "自立と反抗の取り違えを越えてゆく和風世界の剣士",
-      "centralProblem": "人の助言を採用すると自分で選んだ道ではなくなる",
-      "desiredChange": "自分が大切にしたい目的を言葉にし、助言を自分で検討して必要なものを採用できる"
-    },
-    "profileSheet": "assets/charsheets/waga-michi-wo-yuku/profile.png",
-    "profilePreview": "assets/charsheets/waga-michi-wo-yuku/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/kurenai-no-yaiba/profile.png",
+  "profilePreview": "assets/charsheets/kurenai-no-yaiba/profile-preview.jpg"
+ },
+ {
+  "slug": "asu-wo-kire",
+  "titleJa": "明日を斬れ",
+  "titleEn": "Cut through Tomorrow",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "前進",
+   "疾走"
+  ],
+  "energy": "168 BPM",
+  "colors": [
+   "鮮紅",
+   "紺",
+   "青"
+  ],
+  "summary": "朱音は、まだ起きない展開を頭で何度も再生し、今日の稽古が止まるという行き詰まりを抱える剣士。心配を扱う時刻を決め、今は今日の動作へ戻る。",
+  "profile": {
+   "characterName": "朱音",
+   "romanization": "Akane",
+   "sex": "女",
+   "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
+   "role": "未来の心配による現在の停止を越えてゆく和風世界の剣士",
+   "centralProblem": "明日の試合の失敗や評価を想像して確かめずにはいられない",
+   "desiredChange": "心配を扱う時刻を決め、今は今日の動作へ戻る"
   },
-  {
-    "slug": "koshin-wo-seou",
-    "titleJa": "紅神を背負う",
-    "titleEn": "Bearer of the Crimson God",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "前進",
-      "疾走"
-    ],
-    "energy": "160 BPM",
-    "colors": [
-      "夕紅",
-      "黒",
-      "橙"
-    ],
-    "summary": "紅祢は、古い門の守り方だけを守り、守るべき人が新しい道へ移ったことを認めないという行き詰まりを抱える剣士。受け継いだ教えの目的を問い、自分が守りたい価値に沿って役目の実践を変える。",
-    "profile": {
-      "characterName": "紅祢",
-      "romanization": "Akane",
-      "sex": "女",
-      "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
-      "role": "継承した教えの字義への固執を越えてゆく和風世界の剣士",
-      "centralProblem": "伝承された作法を変えると守護神への裏切りになる",
-      "desiredChange": "受け継いだ教えの目的を問い、自分が守りたい価値に沿って役目の実践を変える"
-    },
-    "profileSheet": "assets/charsheets/koshin-wo-seou/profile.png",
-    "profilePreview": "assets/charsheets/koshin-wo-seou/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/asu-wo-kire/profile.png",
+  "profilePreview": "assets/charsheets/asu-wo-kire/profile-preview.jpg"
+ },
+ {
+  "slug": "waga-michi-wo-yuku",
+  "titleJa": "我が道を逝く",
+  "titleEn": "My Path, My Resolve",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "前進",
+   "疾走"
+  ],
+  "energy": "160 BPM",
+  "colors": [
+   "薄生成り",
+   "青緑",
+   "朱",
+   "黒"
+  ],
+  "summary": "紗路は、旅の目的に役立つ助言まで反射的に拒み、確かめず難しい経路を選ぶという行き詰まりを抱える剣士。自分が大切にしたい目的を言葉にし、助言を自分で検討して必要なものを採用できる。",
+  "profile": {
+   "characterName": "紗路",
+   "romanization": "Saro",
+   "sex": "女",
+   "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
+   "role": "自立と反抗の取り違えを越えてゆく和風世界の剣士",
+   "centralProblem": "人の助言を採用すると自分で選んだ道ではなくなる",
+   "desiredChange": "自分が大切にしたい目的を言葉にし、助言を自分で検討して必要なものを採用できる"
   },
-  {
-    "slug": "shutsugeki-no-jin",
-    "titleJa": "出撃の陣",
-    "titleEn": "Formation for the Advance",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "前進",
-      "疾走"
-    ],
-    "energy": "164 BPM",
-    "colors": [
-      "青緑",
-      "白",
-      "黒",
-      "赤"
-    ],
-    "summary": "陣花は、全員が賛成した配置に危険を見つけても黙り、不安を抱えたまま位置へつくという行き詰まりを抱える剣士。相手を否定せず見つけた事実と代案を伝え、検討した配置で出撃する。",
-    "profile": {
-      "characterName": "陣花",
-      "romanization": "Jinka",
-      "sex": "女",
-      "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
-      "role": "集団に異論を言えない同調を越えてゆく和風世界の剣士",
-      "centralProblem": "出撃前に異論を言うと仲間の結束を乱すと思う",
-      "desiredChange": "相手を否定せず見つけた事実と代案を伝え、検討した配置で出撃する"
-    },
-    "profileSheet": "assets/charsheets/shutsugeki-no-jin/profile.png",
-    "profilePreview": "assets/charsheets/shutsugeki-no-jin/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/waga-michi-wo-yuku/profile.png",
+  "profilePreview": "assets/charsheets/waga-michi-wo-yuku/profile-preview.jpg"
+ },
+ {
+  "slug": "koshin-wo-seou",
+  "titleJa": "紅神を背負う",
+  "titleEn": "Bearer of the Crimson God",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "前進",
+   "疾走"
+  ],
+  "energy": "160 BPM",
+  "colors": [
+   "夕紅",
+   "黒",
+   "橙"
+  ],
+  "summary": "紅祢は、古い門の守り方だけを守り、守るべき人が新しい道へ移ったことを認めないという行き詰まりを抱える剣士。受け継いだ教えの目的を問い、自分が守りたい価値に沿って役目の実践を変える。",
+  "profile": {
+   "characterName": "紅祢",
+   "romanization": "Akane",
+   "sex": "女",
+   "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
+   "role": "継承した教えの字義への固執を越えてゆく和風世界の剣士",
+   "centralProblem": "伝承された作法を変えると守護神への裏切りになる",
+   "desiredChange": "受け継いだ教えの目的を問い、自分が守りたい価値に沿って役目の実践を変える"
   },
-  {
-    "slug": "enkai-no-jato",
-    "titleJa": "炎海の邪刀",
-    "titleEn": "The Forbidden Blade of the Flame Sea",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "前進",
-      "疾走"
-    ],
-    "energy": "164 BPM",
-    "colors": [
-      "青",
-      "橙",
-      "金",
-      "黒"
-    ],
-    "summary": "焔凪は、人からの呼び名を自分の本質とみなし、救助の申し出を拒んで破壊へ逃げるという行き詰まりを抱える剣士。邪という声を頭に浮かぶ言葉として捉え直し、実際の一振りで塞がれた道を開く。",
-    "profile": {
-      "characterName": "焔凪",
-      "romanization": "Homunagi",
-      "sex": "女",
-      "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
-      "role": "悪い呼び名との自己同一化を越えてゆく和風世界の剣士",
-      "centralProblem": "邪刀を持つ自分には壊す役しかないと思う",
-      "desiredChange": "邪という声を頭に浮かぶ言葉として捉え直し、実際の一振りで塞がれた道を開く"
-    },
-    "profileSheet": "assets/charsheets/enkai-no-jato/profile.png",
-    "profilePreview": "assets/charsheets/enkai-no-jato/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/koshin-wo-seou/profile.png",
+  "profilePreview": "assets/charsheets/koshin-wo-seou/profile-preview.jpg"
+ },
+ {
+  "slug": "shutsugeki-no-jin",
+  "titleJa": "出撃の陣",
+  "titleEn": "Formation for the Advance",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "前進",
+   "疾走"
+  ],
+  "energy": "164 BPM",
+  "colors": [
+   "青緑",
+   "白",
+   "黒",
+   "赤"
+  ],
+  "summary": "陣花は、全員が賛成した配置に危険を見つけても黙り、不安を抱えたまま位置へつくという行き詰まりを抱える剣士。相手を否定せず見つけた事実と代案を伝え、検討した配置で出撃する。",
+  "profile": {
+   "characterName": "陣花",
+   "romanization": "Jinka",
+   "sex": "女",
+   "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
+   "role": "集団に異論を言えない同調を越えてゆく和風世界の剣士",
+   "centralProblem": "出撃前に異論を言うと仲間の結束を乱すと思う",
+   "desiredChange": "相手を否定せず見つけた事実と代案を伝え、検討した配置で出撃する"
   },
-  {
-    "slug": "kien-banjo",
-    "titleJa": "気炎万丈",
-    "titleEn": "Spirit Ablaze",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "前進",
-      "疾走"
-    ],
-    "energy": "168 BPM",
-    "colors": [
-      "金",
-      "橙",
-      "紅",
-      "紫灰"
-    ],
-    "summary": "陽華は、勝てる相手と得意な技だけを選び、挑戦を避けるという行き詰まりを抱える剣士。勝敗以外の学習目標を定め、不確実な相手との稽古へ参加する。",
-    "profile": {
-      "characterName": "陽華",
-      "romanization": "Haruka",
-      "sex": "女",
-      "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
-      "role": "成功者の評判を守る挑戦回避を越えてゆく和風世界の剣士",
-      "centralProblem": "新しい技で負ければ、今までの勝者という評価まで失う",
-      "desiredChange": "勝敗以外の学習目標を定め、不確実な相手との稽古へ参加する"
-    },
-    "profileSheet": "assets/charsheets/kien-banjo/profile.png",
-    "profilePreview": "assets/charsheets/kien-banjo/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/shutsugeki-no-jin/profile.png",
+  "profilePreview": "assets/charsheets/shutsugeki-no-jin/profile-preview.jpg"
+ },
+ {
+  "slug": "enkai-no-jato",
+  "titleJa": "炎海の邪刀",
+  "titleEn": "The Forbidden Blade of the Flame Sea",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "前進",
+   "疾走"
+  ],
+  "energy": "164 BPM",
+  "colors": [
+   "青",
+   "橙",
+   "金",
+   "黒"
+  ],
+  "summary": "焔凪は、人からの呼び名を自分の本質とみなし、救助の申し出を拒んで破壊へ逃げるという行き詰まりを抱える剣士。邪という声を頭に浮かぶ言葉として捉え直し、実際の一振りで塞がれた道を開く。",
+  "profile": {
+   "characterName": "焔凪",
+   "romanization": "Homunagi",
+   "sex": "女",
+   "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
+   "role": "悪い呼び名との自己同一化を越えてゆく和風世界の剣士",
+   "centralProblem": "邪刀を持つ自分には壊す役しかないと思う",
+   "desiredChange": "邪という声を頭に浮かぶ言葉として捉え直し、実際の一振りで塞がれた道を開く"
   },
-  {
-    "slug": "ochinai-souten",
-    "titleJa": "墜ちない蒼天",
-    "titleEn": "A Sky That Will Not Fall",
-    "genre": "アニメOP風",
-    "mood": [
-      "ダークヒーロー",
-      "都市の緊張",
-      "冷たい怒り",
-      "統制された疾走感"
-    ],
-    "energy": "158 BPM",
-    "colors": [
-      "マゼンタ",
-      "シアン",
-      "濃紺",
-      "黒",
-      "白"
-    ],
-    "summary": "剣と威圧で避難を命じるダークヒーロー、黒瀬ミレイ。報復を恐れる市民の声を聞き、本人が選んだ退路を切り開く。",
-    "profile": {
-      "characterName": "黒瀬 ミレイ",
-      "romanization": "Kurose Mirei",
-      "sex": "女",
-      "age": "20代前半に見える（視覚上の推定）",
-      "role": "近未来都市で活動するダークヒーロー",
-      "centralProblem": "守る相手の恐れを聞かず選択を奪い、かえって避難を妨げてしまう。",
-      "desiredChange": "恐れの理由を質問で確かめ、安全な複数の退路から本人の選択を守る。"
-    },
-    "profileSheet": "assets/charsheets/ochinai-souten/profile.png",
-    "profilePreview": "assets/charsheets/ochinai-souten/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/enkai-no-jato/profile.png",
+  "profilePreview": "assets/charsheets/enkai-no-jato/profile-preview.jpg"
+ },
+ {
+  "slug": "kien-banjo",
+  "titleJa": "気炎万丈",
+  "titleEn": "Spirit Ablaze",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "前進",
+   "疾走"
+  ],
+  "energy": "168 BPM",
+  "colors": [
+   "金",
+   "橙",
+   "紅",
+   "紫灰"
+  ],
+  "summary": "陽華は、勝てる相手と得意な技だけを選び、挑戦を避けるという行き詰まりを抱える剣士。勝敗以外の学習目標を定め、不確実な相手との稽古へ参加する。",
+  "profile": {
+   "characterName": "陽華",
+   "romanization": "Haruka",
+   "sex": "女",
+   "age": "若い女性のアニメ表現。年齢の創作設定は20歳。",
+   "role": "成功者の評判を守る挑戦回避を越えてゆく和風世界の剣士",
+   "centralProblem": "新しい技で負ければ、今までの勝者という評価まで失う",
+   "desiredChange": "勝敗以外の学習目標を定め、不確実な相手との稽古へ参加する"
   },
-  {
-    "slug": "yakai-error-code",
-    "titleJa": "夜界エラーコード",
-    "titleEn": "Error Code: Midnight",
-    "genre": "アニメOP風",
-    "mood": [
-      "緊迫",
-      "疾走",
-      "冷たい雨",
-      "理解の接続"
-    ],
-    "energy": "158 BPM",
-    "colors": [
-      "ミッドナイトネイビー",
-      "黒",
-      "青紫",
-      "深紅",
-      "冷たい白"
-    ],
-    "summary": "短い符号だけで意図まで伝わったと思い込む、夜界の境界監視員・黒瀬玲夜。違う景色を見ていた相棒へ問い返し、観測した事実と行動案を分けて、二人の経路を重ねる。",
-    "profile": {
-      "characterName": "黒瀬 玲夜",
-      "romanization": "Reiya Kurose",
-      "sex": "女",
-      "age": "19〜23歳（創作設定）",
-      "role": "雨天高層区の境界監視員"
-    },
-    "profileSheet": "assets/charsheets/yakai-error-code/profile.png",
-    "profilePreview": "assets/charsheets/yakai-error-code/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/kien-banjo/profile.png",
+  "profilePreview": "assets/charsheets/kien-banjo/profile-preview.jpg"
+ },
+ {
+  "slug": "ochinai-souten",
+  "titleJa": "墜ちない蒼天",
+  "titleEn": "A Sky That Will Not Fall",
+  "genre": "アニメOP風",
+  "mood": [
+   "ダークヒーロー",
+   "都市の緊張",
+   "冷たい怒り",
+   "統制された疾走感"
+  ],
+  "energy": "158 BPM",
+  "colors": [
+   "マゼンタ",
+   "シアン",
+   "濃紺",
+   "黒",
+   "白"
+  ],
+  "summary": "剣と威圧で避難を命じるダークヒーロー、黒瀬ミレイ。報復を恐れる市民の声を聞き、本人が選んだ退路を切り開く。",
+  "profile": {
+   "characterName": "黒瀬 ミレイ",
+   "romanization": "Kurose Mirei",
+   "sex": "女",
+   "age": "20代前半に見える（視覚上の推定）",
+   "role": "近未来都市で活動するダークヒーロー",
+   "centralProblem": "守る相手の恐れを聞かず選択を奪い、かえって避難を妨げてしまう。",
+   "desiredChange": "恐れの理由を質問で確かめ、安全な複数の退路から本人の選択を守る。"
   },
-  {
-    "slug": "sekka-dangetsu",
-    "titleJa": "雪華断月",
-    "titleEn": "Snowblossom Mooncleaver",
-    "genre": "和楽器ロック",
-    "mood": [
-      "冷たい緊張",
-      "誇り",
-      "苦い訂正",
-      "鋭い解放"
-    ],
-    "energy": "154 BPM",
-    "colors": [
-      "雪白",
-      "墨黒",
-      "朱赤",
-      "琥珀"
-    ],
-    "summary": "誤りを認めれば信用を失うと思い、言い訳を重ねる雪の関所の剣士、霜宮紗月。止めた通行人へ札を返し、自分の判断が生んだ不利益を取り除く。",
-    "profile": {
-      "characterName": "霜宮 紗月",
-      "romanization": "Shimomiya Satsuki",
-      "sex": "女",
-      "age": "24歳（創作設定）",
-      "role": "雪の関所の当番頭",
-      "appearance": "高い位置で結んだ長い黒髪、琥珀の目、黒い和装剣士服、赤帯、長刀と黒い鞘。",
-      "personality": "仕事に誇りがあり、間違いの訂正を求められると弁解が長くなる。",
-      "centralProblem": "誤認を認めると信用を失うと思い、謝罪と足止め解除ができない。",
-      "desiredChange": "見落としを認めて謝り、札と荷を戻す。即座の赦しを条件にしない。"
-    },
-    "profileSheet": "assets/charsheets/sekka-dangetsu/profile.png",
-    "profilePreview": "assets/charsheets/sekka-dangetsu/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/ochinai-souten/profile.png",
+  "profilePreview": "assets/charsheets/ochinai-souten/profile-preview.jpg"
+ },
+ {
+  "slug": "yakai-error-code",
+  "titleJa": "夜界エラーコード",
+  "titleEn": "Error Code: Midnight",
+  "genre": "アニメOP風",
+  "mood": [
+   "緊迫",
+   "疾走",
+   "冷たい雨",
+   "理解の接続"
+  ],
+  "energy": "158 BPM",
+  "colors": [
+   "ミッドナイトネイビー",
+   "黒",
+   "青紫",
+   "深紅",
+   "冷たい白"
+  ],
+  "summary": "短い符号だけで意図まで伝わったと思い込む、夜界の境界監視員・黒瀬玲夜。違う景色を見ていた相棒へ問い返し、観測した事実と行動案を分けて、二人の経路を重ねる。",
+  "profile": {
+   "characterName": "黒瀬 玲夜",
+   "romanization": "Reiya Kurose",
+   "sex": "女",
+   "age": "19〜23歳（創作設定）",
+   "role": "雨天高層区の境界監視員"
   },
-  {
-    "slug": "zansho-no-mukou-e",
-    "titleJa": "残照の向こうへ",
-    "titleEn": "Beyond the Afterglow",
-    "genre": "和楽器ロック",
-    "mood": [
-      "悔しさ",
-      "余熱",
-      "静かな判断",
-      "再出発"
-    ],
-    "colors": [
-      "墨黒",
-      "炭灰",
-      "橙",
-      "青緑"
-    ],
-    "summary": "七年守ってきた橋の再建をやめられない剣士、黒瀬朔。川筋も街道も移った土地で、過去の努力への悔しさを抱えながら、残った木材を今の暮らしへ渡す。",
-    "profile": {
-      "characterName": "黒瀬 朔",
-      "romanization": "Kurose Saku",
-      "sex": "女",
-      "age": 24,
-      "role": "旧街道の元守り手、船大工の家で育った剣士"
-    },
-    "profileSheet": "assets/charsheets/zansho-no-mukou-e/profile.png"
+  "profileSheet": "assets/charsheets/yakai-error-code/profile.png",
+  "profilePreview": "assets/charsheets/yakai-error-code/profile-preview.jpg"
+ },
+ {
+  "slug": "sekka-dangetsu",
+  "titleJa": "雪華断月",
+  "titleEn": "Snowblossom Mooncleaver",
+  "genre": "和楽器ロック",
+  "mood": [
+   "冷たい緊張",
+   "誇り",
+   "苦い訂正",
+   "鋭い解放"
+  ],
+  "energy": "154 BPM",
+  "colors": [
+   "雪白",
+   "墨黒",
+   "朱赤",
+   "琥珀"
+  ],
+  "summary": "誤りを認めれば信用を失うと思い、言い訳を重ねる雪の関所の剣士、霜宮紗月。止めた通行人へ札を返し、自分の判断が生んだ不利益を取り除く。",
+  "profile": {
+   "characterName": "霜宮 紗月",
+   "romanization": "Shimomiya Satsuki",
+   "sex": "女",
+   "age": "24歳（創作設定）",
+   "role": "雪の関所の当番頭",
+   "appearance": "高い位置で結んだ長い黒髪、琥珀の目、黒い和装剣士服、赤帯、長刀と黒い鞘。",
+   "personality": "仕事に誇りがあり、間違いの訂正を求められると弁解が長くなる。",
+   "centralProblem": "誤認を認めると信用を失うと思い、謝罪と足止め解除ができない。",
+   "desiredChange": "見落としを認めて謝り、札と荷を戻す。即座の赦しを条件にしない。"
   },
-  {
-    "slug": "asu-wo-hanasuna",
-    "titleJa": "明日を離すな",
-    "titleEn": "Hold On to Tomorrow",
-    "genre": "アニメOP風",
-    "mood": [
-      "強がり",
-      "ためらい",
-      "共闘",
-      "夜明け"
-    ],
-    "colors": [
-      "墨黒",
-      "古金",
-      "朱赤",
-      "橙",
-      "灰青"
-    ],
-    "summary": "人に任せることが怖く、限界でも「平気」と笑う双剣の隊長、篝 朱璃。灰嵐の避難路で、自分の限界を伝え、仲間の名を呼ぶ。",
-    "profile": {
-      "characterName": "篝 朱璃",
-      "romanization": "Kagari Akari",
-      "sex": "女",
-      "role": "灰灯の街の避難路を守る双剣の隊長"
-    },
-    "profileSheet": "assets/charsheets/asu-wo-hanasuna/profile.png"
+  "profileSheet": "assets/charsheets/sekka-dangetsu/profile.png",
+  "profilePreview": "assets/charsheets/sekka-dangetsu/profile-preview.jpg"
+ },
+ {
+  "slug": "zansho-no-mukou-e",
+  "titleJa": "残照の向こうへ",
+  "titleEn": "Beyond the Afterglow",
+  "genre": "和楽器ロック",
+  "mood": [
+   "悔しさ",
+   "余熱",
+   "静かな判断",
+   "再出発"
+  ],
+  "colors": [
+   "墨黒",
+   "炭灰",
+   "橙",
+   "青緑"
+  ],
+  "summary": "七年守ってきた橋の再建をやめられない剣士、黒瀬朔。川筋も街道も移った土地で、過去の努力への悔しさを抱えながら、残った木材を今の暮らしへ渡す。",
+  "profile": {
+   "characterName": "黒瀬 朔",
+   "romanization": "Kurose Saku",
+   "sex": "女",
+   "age": 24,
+   "role": "旧街道の元守り手、船大工の家で育った剣士"
   },
-  {
-    "slug": "maximum-dash",
-    "titleJa": "マキシマムダッシュ",
-    "titleEn": "Maximum Dash",
-    "genre": "ボカロ風",
-    "mood": [
-      "元気",
-      "前向き",
-      "疾走感",
-      "ポップ"
-    ],
-    "colors": [
-      "シアンブルー",
-      "マゼンタピンク",
-      "黄色",
-      "白",
-      "ダークネイビー"
-    ],
-    "summary": "シアンとマゼンタの軌跡を残して全力で走る、無邪気なハイスピードキャラクター。",
-    "profileSheet": "assets/charsheets/maximum-dash/profile.png",
-    "simpleSheet": "assets/charsheets/maximum-dash/simple.png"
+  "profileSheet": "assets/charsheets/zansho-no-mukou-e/profile.png"
+ },
+ {
+  "slug": "asu-wo-hanasuna",
+  "titleJa": "明日を離すな",
+  "titleEn": "Hold On to Tomorrow",
+  "genre": "アニメOP風",
+  "mood": [
+   "強がり",
+   "ためらい",
+   "共闘",
+   "夜明け"
+  ],
+  "colors": [
+   "墨黒",
+   "古金",
+   "朱赤",
+   "橙",
+   "灰青"
+  ],
+  "summary": "人に任せることが怖く、限界でも「平気」と笑う双剣の隊長、篝 朱璃。灰嵐の避難路で、自分の限界を伝え、仲間の名を呼ぶ。",
+  "profile": {
+   "characterName": "篝 朱璃",
+   "romanization": "Kagari Akari",
+   "sex": "女",
+   "role": "灰灯の街の避難路を守る双剣の隊長"
   },
-  {
-    "slug": "uzan-no-batto",
-    "titleJa": "雨残の抜刀",
-    "titleEn": "Rain Remnant Draw",
-    "genre": "和楽器ロック",
-    "mood": [
-      "孤独",
-      "緊張",
-      "戦闘直前の静寂"
-    ],
-    "colors": [
-      "ダークネイビー",
-      "スチールブルー",
-      "白光",
-      "ピンク"
-    ],
-    "summary": "雨の石畳に膝をつき、抜刀の一瞬まで呼吸を細くする姉。静けさの中で迷いを断つ。",
-    "relationship": "止まらない覚悟の姉",
-    "profileSheet": "assets/charsheets/uzan-no-batto/profile.png",
-    "simpleSheet": "assets/charsheets/uzan-no-batto/simple.png"
+  "profileSheet": "assets/charsheets/asu-wo-hanasuna/profile.png"
+ },
+ {
+  "slug": "maximum-dash",
+  "titleJa": "マキシマムダッシュ",
+  "titleEn": "Maximum Dash",
+  "genre": "ボカロ風",
+  "mood": [
+   "元気",
+   "前向き",
+   "疾走感",
+   "ポップ"
+  ],
+  "colors": [
+   "シアンブルー",
+   "マゼンタピンク",
+   "黄色",
+   "白",
+   "ダークネイビー"
+  ],
+  "summary": "シアンとマゼンタの軌跡を残して全力で走る、無邪気なハイスピードキャラクター。",
+  "profileSheet": "assets/charsheets/maximum-dash/profile.png",
+  "simpleSheet": "assets/charsheets/maximum-dash/simple.png"
+ },
+ {
+  "slug": "uzan-no-batto",
+  "titleJa": "雨残の抜刀",
+  "titleEn": "Rain Remnant Draw",
+  "genre": "和楽器ロック",
+  "mood": [
+   "孤独",
+   "緊張",
+   "戦闘直前の静寂"
+  ],
+  "colors": [
+   "ダークネイビー",
+   "スチールブルー",
+   "白光",
+   "ピンク"
+  ],
+  "summary": "雨の石畳に膝をつき、抜刀の一瞬まで呼吸を細くする姉。静けさの中で迷いを断つ。",
+  "relationship": "止まらない覚悟の姉",
+  "profileSheet": "assets/charsheets/uzan-no-batto/profile.png",
+  "simpleSheet": "assets/charsheets/uzan-no-batto/simple.png"
+ },
+ {
+  "slug": "tomaranai-kakugo",
+  "titleJa": "止まらない覚悟",
+  "titleEn": "Resolve Not to Stop",
+  "genre": "和楽器ロック",
+  "mood": [
+   "疾走",
+   "決意",
+   "夜の鼓動"
+  ],
+  "colors": [
+   "ダークネイビー",
+   "黒",
+   "赤",
+   "青",
+   "オレンジ"
+  ],
+  "summary": "雨の都市夜景を、緋色の差し色と刀で走り抜ける妹。止まれない理由を走りながら探す。",
+  "relationship": "雨残の抜刀の妹",
+  "profileSheet": "assets/charsheets/tomaranai-kakugo/profile.png",
+  "simpleSheet": "assets/charsheets/tomaranai-kakugo/simple.png"
+ },
+ {
+  "slug": "beniseido-signal",
+  "titleJa": "紅聖堂のシグナル",
+  "titleEn": "Red Cathedral Signal",
+  "genre": "ボカロ風",
+  "mood": [
+   "dark gothic",
+   "rebellious",
+   "dramatic",
+   "digital"
+  ],
+  "colors": [
+   "black",
+   "deep crimson",
+   "red light",
+   "gold",
+   "white"
+  ],
+  "summary": "赤い崩壊聖堂で、禁じられた信号を自分の声へ変えるダークヒロイン。祈り、命令、沈黙をノイズごと上書きして、閉じた扉を開く。",
+  "profile": {
+   "characterName": "黒羽 ルカ",
+   "romanization": "Kuroha Luka",
+   "sex": "女",
+   "role": "禁じられた信号を歌に変換するダークヒロイン型ボーカル"
   },
-  {
-    "slug": "tomaranai-kakugo",
-    "titleJa": "止まらない覚悟",
-    "titleEn": "Resolve Not to Stop",
-    "genre": "和楽器ロック",
-    "mood": [
-      "疾走",
-      "決意",
-      "夜の鼓動"
-    ],
-    "colors": [
-      "ダークネイビー",
-      "黒",
-      "赤",
-      "青",
-      "オレンジ"
-    ],
-    "summary": "雨の都市夜景を、緋色の差し色と刀で走り抜ける妹。止まれない理由を走りながら探す。",
-    "relationship": "雨残の抜刀の妹",
-    "profileSheet": "assets/charsheets/tomaranai-kakugo/profile.png",
-    "simpleSheet": "assets/charsheets/tomaranai-kakugo/simple.png"
+  "profileSheet": "assets/charsheets/beniseido-signal/profile.png",
+  "simpleSheet": "assets/charsheets/beniseido-signal/simple.png"
+ },
+ {
+  "slug": "kosen-no-chikai",
+  "titleJa": "紅閃ノ誓い",
+  "titleEn": "Crimson Flash Oath",
+  "genre": "和楽器ロック",
+  "mood": [
+   "決意",
+   "紅蓮",
+   "疾走",
+   "剣戟"
+  ],
+  "colors": [
+   "黒",
+   "白",
+   "深紅",
+   "金",
+   "炎色"
+  ],
+  "summary": "黒白の髪と紅い瞳を持つ女剣士。鳥居前で抜刀し、燃える刃に誓いを刻む。",
+  "profile": {
+   "characterName": "紅月 サヤ",
+   "romanization": "Akatsuki Saya",
+   "sex": "女",
+   "role": "紅い太刀で迷いを断つ巫女剣士"
   },
-  {
-    "slug": "beniseido-signal",
-    "titleJa": "紅聖堂のシグナル",
-    "titleEn": "Red Cathedral Signal",
-    "genre": "ボカロ風",
-    "mood": [
-      "dark gothic",
-      "rebellious",
-      "dramatic",
-      "digital"
-    ],
-    "colors": [
-      "black",
-      "deep crimson",
-      "red light",
-      "gold",
-      "white"
-    ],
-    "summary": "赤い崩壊聖堂で、禁じられた信号を自分の声へ変えるダークヒロイン。祈り、命令、沈黙をノイズごと上書きして、閉じた扉を開く。",
-    "profile": {
-      "characterName": "黒羽 ルカ",
-      "romanization": "Kuroha Luka",
-      "sex": "女",
-      "role": "禁じられた信号を歌に変換するダークヒロイン型ボーカル"
-    },
-    "profileSheet": "assets/charsheets/beniseido-signal/profile.png",
-    "simpleSheet": "assets/charsheets/beniseido-signal/simple.png"
+  "profileSheet": "assets/charsheets/kosen-no-chikai/profile.png",
+  "simpleSheet": "assets/charsheets/kosen-no-chikai/simple.png"
+ },
+ {
+  "slug": "ren-u-no-kage",
+  "titleJa": "蓮雨ノ影",
+  "titleEn": "Lotus Rain Shadow",
+  "genre": "和楽器ロック",
+  "mood": [
+   "静寂",
+   "雨",
+   "影",
+   "内なる炎"
+  ],
+  "colors": [
+   "青灰",
+   "深緑",
+   "薄金",
+   "墨色",
+   "水色"
+  ],
+  "summary": "大きな笠と青灰の着物をまとい、蓮の湿地を静かに歩く影の旅人。",
+  "profile": {
+   "characterName": "水蓮 ミオ",
+   "romanization": "Suiren Mio",
+   "sex": "女",
+   "role": "雨音の奥に刃を隠す旅の術者"
   },
-  {
-    "slug": "kosen-no-chikai",
-    "titleJa": "紅閃ノ誓い",
-    "titleEn": "Crimson Flash Oath",
-    "genre": "和楽器ロック",
-    "mood": [
-      "決意",
-      "紅蓮",
-      "疾走",
-      "剣戟"
-    ],
-    "colors": [
-      "黒",
-      "白",
-      "深紅",
-      "金",
-      "炎色"
-    ],
-    "summary": "黒白の髪と紅い瞳を持つ女剣士。鳥居前で抜刀し、燃える刃に誓いを刻む。",
-    "profile": {
-      "characterName": "紅月 サヤ",
-      "romanization": "Akatsuki Saya",
-      "sex": "女",
-      "role": "紅い太刀で迷いを断つ巫女剣士"
-    },
-    "profileSheet": "assets/charsheets/kosen-no-chikai/profile.png",
-    "simpleSheet": "assets/charsheets/kosen-no-chikai/simple.png"
+  "profileSheet": "assets/charsheets/ren-u-no-kage/profile.png",
+  "simpleSheet": "assets/charsheets/ren-u-no-kage/simple.png"
+ },
+ {
+  "slug": "hakkou-no-hangyakusha",
+  "titleJa": "白光の反逆者",
+  "titleEn": "White Light Rebel",
+  "genre": "アニメOP風",
+  "mood": [
+   "覚醒",
+   "反逆",
+   "白光",
+   "希望"
+  ],
+  "colors": [
+   "白",
+   "銀",
+   "黒",
+   "スチールブルー",
+   "淡い金"
+  ],
+  "summary": "崩れた大聖堂の光へ剣を掲げる少年剣士。逆光の中で背中から決意を語る。",
+  "profile": {
+   "characterName": "白城 レン",
+   "romanization": "Shiroki Ren",
+   "sex": "男",
+   "role": "崩壊都市で光を奪い返す少年剣士"
   },
-  {
-    "slug": "ren-u-no-kage",
-    "titleJa": "蓮雨ノ影",
-    "titleEn": "Lotus Rain Shadow",
-    "genre": "和楽器ロック",
-    "mood": [
-      "静寂",
-      "雨",
-      "影",
-      "内なる炎"
-    ],
-    "colors": [
-      "青灰",
-      "深緑",
-      "薄金",
-      "墨色",
-      "水色"
-    ],
-    "summary": "大きな笠と青灰の着物をまとい、蓮の湿地を静かに歩く影の旅人。",
-    "profile": {
-      "characterName": "水蓮 ミオ",
-      "romanization": "Suiren Mio",
-      "sex": "女",
-      "role": "雨音の奥に刃を隠す旅の術者"
-    },
-    "profileSheet": "assets/charsheets/ren-u-no-kage/profile.png",
-    "simpleSheet": "assets/charsheets/ren-u-no-kage/simple.png"
+  "profileSheet": "assets/charsheets/hakkou-no-hangyakusha/profile.png",
+  "simpleSheet": "assets/charsheets/hakkou-no-hangyakusha/simple.png"
+ },
+ {
+  "slug": "kaede-naru-yoru",
+  "titleJa": "楓鳴る夜",
+  "titleEn": "Maple Ringing Night",
+  "genre": "和楽器ポップ",
+  "mood": [
+   "温かい",
+   "秋夜",
+   "きらめき",
+   "和ポップ"
+  ],
+  "colors": [
+   "紅葉色",
+   "琥珀",
+   "黒",
+   "白",
+   "金"
+  ],
+  "summary": "紅葉の夜に三味線を抱え、やわらかな灯りの中で笑う演奏少女。",
+  "profile": {
+   "characterName": "楓音 ユイ",
+   "romanization": "Kaedeoto Yui",
+   "sex": "女",
+   "role": "紅葉の灯りを音に変える三味線少女"
   },
-  {
-    "slug": "hakkou-no-hangyakusha",
-    "titleJa": "白光の反逆者",
-    "titleEn": "White Light Rebel",
-    "genre": "アニメOP風",
-    "mood": [
-      "覚醒",
-      "反逆",
-      "白光",
-      "希望"
-    ],
-    "colors": [
-      "白",
-      "銀",
-      "黒",
-      "スチールブルー",
-      "淡い金"
-    ],
-    "summary": "崩れた大聖堂の光へ剣を掲げる少年剣士。逆光の中で背中から決意を語る。",
-    "profile": {
-      "characterName": "白城 レン",
-      "romanization": "Shiroki Ren",
-      "sex": "男",
-      "role": "崩壊都市で光を奪い返す少年剣士"
-    },
-    "profileSheet": "assets/charsheets/hakkou-no-hangyakusha/profile.png",
-    "simpleSheet": "assets/charsheets/hakkou-no-hangyakusha/simple.png"
+  "profileSheet": "assets/charsheets/kaede-naru-yoru/profile.png",
+  "simpleSheet": "assets/charsheets/kaede-naru-yoru/simple.png"
+ },
+ {
+  "slug": "shionari-no-yaiba",
+  "titleJa": "潮鳴りノ刃",
+  "titleEn": "Blade of the Tide Roar",
+  "genre": "和楽器ロック",
+  "mood": [
+   "荒波",
+   "決意",
+   "神社",
+   "疾走",
+   "刀"
+  ],
+  "colors": [
+   "白",
+   "墨色",
+   "海青",
+   "灰緑",
+   "淡い金"
+  ],
+  "summary": "断崖の社と荒海を背にした、白衣と刀の和風剣士。風と波に削られた静かな覚悟をまとう。",
+  "profile": {
+   "characterName": "潮凪 リン",
+   "romanization": "Shionagi Rin",
+   "sex": "女",
+   "role": "断崖の社と荒海を背にした、白衣と刀の和風剣士。風と波に削られた静かな覚悟をまとう。"
   },
-  {
-    "slug": "kaede-naru-yoru",
-    "titleJa": "楓鳴る夜",
-    "titleEn": "Maple Ringing Night",
-    "genre": "和楽器ポップ",
-    "mood": [
-      "温かい",
-      "秋夜",
-      "きらめき",
-      "和ポップ"
-    ],
-    "colors": [
-      "紅葉色",
-      "琥珀",
-      "黒",
-      "白",
-      "金"
-    ],
-    "summary": "紅葉の夜に三味線を抱え、やわらかな灯りの中で笑う演奏少女。",
-    "profile": {
-      "characterName": "楓音 ユイ",
-      "romanization": "Kaedeoto Yui",
-      "sex": "女",
-      "role": "紅葉の灯りを音に変える三味線少女"
-    },
-    "profileSheet": "assets/charsheets/kaede-naru-yoru/profile.png",
-    "simpleSheet": "assets/charsheets/kaede-naru-yoru/simple.png"
+  "profileSheet": "assets/charsheets/shionari-no-yaiba/profile.png",
+  "simpleSheet": "assets/charsheets/shionari-no-yaiba/simple.png"
+ },
+ {
+  "slug": "torii-kage-no-seika",
+  "titleJa": "鳥居影ノ誓火",
+  "titleEn": "Oathfire Under the Torii Shadow",
+  "genre": "和楽器ロック",
+  "mood": [
+   "鳥居",
+   "誓い",
+   "影",
+   "和風",
+   "内なる炎"
+  ],
+  "colors": [
+   "朱赤",
+   "藍黒",
+   "土色",
+   "生成り",
+   "空色"
+  ],
+  "summary": "朱い鳥居の下に立つ、落ち着いた視線の和装少女。陽光と影の境目で誓いを抱く。",
+  "profile": {
+   "characterName": "朱鳥 カナメ",
+   "romanization": "Akatori Kaname",
+   "sex": "女",
+   "role": "朱い鳥居の下に立つ、落ち着いた視線の和装少女。陽光と影の境目で誓いを抱く。"
   },
-  {
-    "slug": "shionari-no-yaiba",
-    "titleJa": "潮鳴りノ刃",
-    "titleEn": "Blade of the Tide Roar",
-    "genre": "和楽器ロック",
-    "mood": [
-      "荒波",
-      "決意",
-      "神社",
-      "疾走",
-      "刀"
-    ],
-    "colors": [
-      "白",
-      "墨色",
-      "海青",
-      "灰緑",
-      "淡い金"
-    ],
-    "summary": "断崖の社と荒海を背にした、白衣と刀の和風剣士。風と波に削られた静かな覚悟をまとう。",
-    "profile": {
-      "characterName": "潮凪 リン",
-      "romanization": "Shionagi Rin",
-      "sex": "女",
-      "role": "断崖の社と荒海を背にした、白衣と刀の和風剣士。風と波に削られた静かな覚悟をまとう。"
-    },
-    "profileSheet": "assets/charsheets/shionari-no-yaiba/profile.png",
-    "simpleSheet": "assets/charsheets/shionari-no-yaiba/simple.png"
+  "profileSheet": "assets/charsheets/torii-kage-no-seika/profile.png",
+  "simpleSheet": "assets/charsheets/torii-kage-no-seika/simple.png"
+ },
+ {
+  "slug": "fudabi-no-ranbu",
+  "titleJa": "札火ノ乱舞",
+  "titleEn": "Talisman Fire Dance",
+  "genre": "和楽器ロック",
+  "mood": [
+   "呪符",
+   "青炎",
+   "月",
+   "巫女",
+   "激しさ"
+  ],
+  "colors": [
+   "白",
+   "紅",
+   "藍",
+   "青炎",
+   "黒",
+   "金",
+   "蓮桃"
+  ],
+  "summary": "巨大な蓮灯の前に立つ光の巫女アヤメと、青い蓮の陰で札火を支える影の巫女ユラの二人組。",
+  "profile": {
+   "characterName": "符月 アヤメ / 蓮灯 ユラ",
+   "romanization": "Fuzuki Ayame / Hasutou Yura",
+   "sex": "女",
+   "role": "巨大な蓮灯の前に立つ光の巫女アヤメと、青い蓮の陰で札火を支える影の巫女ユラの二人組。1枚のキャラクターシートに二人とも入れる。"
   },
-  {
-    "slug": "torii-kage-no-seika",
-    "titleJa": "鳥居影ノ誓火",
-    "titleEn": "Oathfire Under the Torii Shadow",
-    "genre": "和楽器ロック",
-    "mood": [
-      "鳥居",
-      "誓い",
-      "影",
-      "和風",
-      "内なる炎"
-    ],
-    "colors": [
-      "朱赤",
-      "藍黒",
-      "土色",
-      "生成り",
-      "空色"
-    ],
-    "summary": "朱い鳥居の下に立つ、落ち着いた視線の和装少女。陽光と影の境目で誓いを抱く。",
-    "profile": {
-      "characterName": "朱鳥 カナメ",
-      "romanization": "Akatori Kaname",
-      "sex": "女",
-      "role": "朱い鳥居の下に立つ、落ち着いた視線の和装少女。陽光と影の境目で誓いを抱く。"
-    },
-    "profileSheet": "assets/charsheets/torii-kage-no-seika/profile.png",
-    "simpleSheet": "assets/charsheets/torii-kage-no-seika/simple.png"
+  "profileSheet": "assets/charsheets/fudabi-no-ranbu/profile.png",
+  "simpleSheet": "assets/charsheets/fudabi-no-ranbu/simple.png"
+ },
+ {
+  "slug": "soukan-no-braver",
+  "titleJa": "蒼冠のブレイバー",
+  "titleEn": "Azure-Crowned Braver",
+  "genre": "アニメOP風",
+  "mood": [
+   "勇気",
+   "王道",
+   "蒼",
+   "希望",
+   "冒険"
+  ],
+  "colors": [
+   "蒼",
+   "白",
+   "金",
+   "淡緑",
+   "クリーム"
+  ],
+  "summary": "青と金の装飾に包まれた少年騎士。花と波の紋様を背負い、真正面から未来へ手を伸ばす。",
+  "profile": {
+   "characterName": "蒼冠 レオ",
+   "romanization": "Soukan Leo",
+   "sex": "男",
+   "role": "青と金の装飾に包まれた少年騎士。花と波の紋様を背負い、真正面から未来へ手を伸ばす。"
   },
-  {
-    "slug": "fudabi-no-ranbu",
-    "titleJa": "札火ノ乱舞",
-    "titleEn": "Talisman Fire Dance",
-    "genre": "和楽器ロック",
-    "mood": [
-      "呪符",
-      "青炎",
-      "月",
-      "巫女",
-      "激しさ"
-    ],
-    "colors": [
-      "白",
-      "紅",
-      "藍",
-      "青炎",
-      "黒",
-      "金",
-      "蓮桃"
-    ],
-    "summary": "巨大な蓮灯の前に立つ光の巫女アヤメと、青い蓮の陰で札火を支える影の巫女ユラの二人組。",
-    "profile": {
-      "characterName": "符月 アヤメ / 蓮灯 ユラ",
-      "romanization": "Fuzuki Ayame / Hasutou Yura",
-      "sex": "女",
-      "role": "巨大な蓮灯の前に立つ光の巫女アヤメと、青い蓮の陰で札火を支える影の巫女ユラの二人組。1枚のキャラクターシートに二人とも入れる。"
-    },
-    "profileSheet": "assets/charsheets/fudabi-no-ranbu/profile.png",
-    "simpleSheet": "assets/charsheets/fudabi-no-ranbu/simple.png"
+  "profileSheet": "assets/charsheets/soukan-no-braver/profile.png",
+  "simpleSheet": "assets/charsheets/soukan-no-braver/simple.png"
+ },
+ {
+  "slug": "yusen-restart",
+  "titleJa": "夕閃リスタート",
+  "titleEn": "Dusk Flash Restart",
+  "genre": "アニメOP風",
+  "mood": [
+   "夕焼け",
+   "再出発",
+   "手を伸ばす",
+   "青春",
+   "疾走"
+  ],
+  "colors": [
+   "夕橙",
+   "藍",
+   "白",
+   "茶",
+   "薄紫"
+  ],
+  "summary": "夕焼けの街を背に手を伸ばす少女。弱さを抱えたまま走り出す主人公感がある。",
+  "profile": {
+   "characterName": "夕凪 ミハル",
+   "romanization": "Yuunagi Miharu",
+   "sex": "女",
+   "role": "夕焼けの街を背に手を伸ばす少女。弱さを抱えたまま走り出す主人公感がある。"
   },
-  {
-    "slug": "soukan-no-braver",
-    "titleJa": "蒼冠のブレイバー",
-    "titleEn": "Azure-Crowned Braver",
-    "genre": "アニメOP風",
-    "mood": [
-      "勇気",
-      "王道",
-      "蒼",
-      "希望",
-      "冒険"
-    ],
-    "colors": [
-      "蒼",
-      "白",
-      "金",
-      "淡緑",
-      "クリーム"
-    ],
-    "summary": "青と金の装飾に包まれた少年騎士。花と波の紋様を背負い、真正面から未来へ手を伸ばす。",
-    "profile": {
-      "characterName": "蒼冠 レオ",
-      "romanization": "Soukan Leo",
-      "sex": "男",
-      "role": "青と金の装飾に包まれた少年騎士。花と波の紋様を背負い、真正面から未来へ手を伸ばす。"
-    },
-    "profileSheet": "assets/charsheets/soukan-no-braver/profile.png",
-    "simpleSheet": "assets/charsheets/soukan-no-braver/simple.png"
+  "profileSheet": "assets/charsheets/yusen-restart/profile.png",
+  "simpleSheet": "assets/charsheets/yusen-restart/simple.png"
+ },
+ {
+  "slug": "citrus-code",
+  "titleJa": "シトラスコード",
+  "titleEn": "Citrus Code",
+  "genre": "ボカロ風",
+  "mood": [
+   "カラフル",
+   "デジタル",
+   "中毒性",
+   "柑橘",
+   "ポップ"
+  ],
+  "colors": [
+   "シアン",
+   "レモンイエロー",
+   "白",
+   "ピンク",
+   "黒"
+  ],
+  "summary": "シアンと黄色のポップな色彩に包まれた近未来少女。軽さと毒気のあるボカロ感。",
+  "profile": {
+   "characterName": "柑野 ルカ",
+   "romanization": "Kanno Ruka",
+   "sex": "女",
+   "role": "シアンと黄色のポップな色彩に包まれた近未来少女。軽さと毒気のあるボカロ感。"
   },
-  {
-    "slug": "yusen-restart",
-    "titleJa": "夕閃リスタート",
-    "titleEn": "Dusk Flash Restart",
-    "genre": "アニメOP風",
-    "mood": [
-      "夕焼け",
-      "再出発",
-      "手を伸ばす",
-      "青春",
-      "疾走"
-    ],
-    "colors": [
-      "夕橙",
-      "藍",
-      "白",
-      "茶",
-      "薄紫"
-    ],
-    "summary": "夕焼けの街を背に手を伸ばす少女。弱さを抱えたまま走り出す主人公感がある。",
-    "profile": {
-      "characterName": "夕凪 ミハル",
-      "romanization": "Yuunagi Miharu",
-      "sex": "女",
-      "role": "夕焼けの街を背に手を伸ばす少女。弱さを抱えたまま走り出す主人公感がある。"
-    },
-    "profileSheet": "assets/charsheets/yusen-restart/profile.png",
-    "simpleSheet": "assets/charsheets/yusen-restart/simple.png"
+  "profileSheet": "assets/charsheets/citrus-code/profile.png",
+  "simpleSheet": "assets/charsheets/citrus-code/simple.png"
+ },
+ {
+  "slug": "hanafuda-hirari",
+  "titleJa": "花札ひらり",
+  "titleEn": "Hanafuda Flutter",
+  "genre": "和楽器ポップ",
+  "mood": [
+   "花札",
+   "祝祭",
+   "和ポップ",
+   "軽やか",
+   "月明かり"
+  ],
+  "colors": [
+   "白",
+   "紅",
+   "藍",
+   "青",
+   "金",
+   "薄桃"
+  ],
+  "summary": "札と青い炎に囲まれた華やかな和装少女。ロックよりも軽やかな祝祭感へ寄せる。",
+  "profile": {
+   "characterName": "花守 イロハ",
+   "romanization": "Hanamori Iroha",
+   "sex": "女",
+   "role": "札と青い炎に囲まれた華やかな和装少女。ロックよりも軽やかな祝祭感へ寄せる。"
   },
-  {
-    "slug": "citrus-code",
-    "titleJa": "シトラスコード",
-    "titleEn": "Citrus Code",
-    "genre": "ボカロ風",
-    "mood": [
-      "カラフル",
-      "デジタル",
-      "中毒性",
-      "柑橘",
-      "ポップ"
-    ],
-    "colors": [
-      "シアン",
-      "レモンイエロー",
-      "白",
-      "ピンク",
-      "黒"
-    ],
-    "summary": "シアンと黄色のポップな色彩に包まれた近未来少女。軽さと毒気のあるボカロ感。",
-    "profile": {
-      "characterName": "柑野 ルカ",
-      "romanization": "Kanno Ruka",
-      "sex": "女",
-      "role": "シアンと黄色のポップな色彩に包まれた近未来少女。軽さと毒気のあるボカロ感。"
-    },
-    "profileSheet": "assets/charsheets/citrus-code/profile.png",
-    "simpleSheet": "assets/charsheets/citrus-code/simple.png"
+  "profileSheet": "assets/charsheets/hanafuda-hirari/profile.png",
+  "simpleSheet": "assets/charsheets/hanafuda-hirari/simple.png"
+ },
+ {
+  "slug": "tenyoku-rewrite",
+  "titleJa": "天翼リライト",
+  "titleEn": "Heavenwing Rewrite",
+  "genre": "アニメOP風",
+  "mood": [
+   "降臨",
+   "覚醒",
+   "光翼",
+   "空中都市",
+   "希望"
+  ],
+  "colors": [
+   "白",
+   "アイスブルー",
+   "シアン",
+   "淡い銀",
+   "空色"
+  ],
+  "summary": "巨大な光翼で空中都市へ降り立つ少女。断絶した空と地上をつなぎ、昨日の空を書き換える。",
+  "profile": {
+   "characterName": "天羽 シエル",
+   "romanization": "Amahane Ciel",
+   "sex": "女",
+   "role": "空中都市へ降臨する光翼の守護者"
   },
-  {
-    "slug": "hanafuda-hirari",
-    "titleJa": "花札ひらり",
-    "titleEn": "Hanafuda Flutter",
-    "genre": "和楽器ポップ",
-    "mood": [
-      "花札",
-      "祝祭",
-      "和ポップ",
-      "軽やか",
-      "月明かり"
-    ],
-    "colors": [
-      "白",
-      "紅",
-      "藍",
-      "青",
-      "金",
-      "薄桃"
-    ],
-    "summary": "札と青い炎に囲まれた華やかな和装少女。ロックよりも軽やかな祝祭感へ寄せる。",
-    "profile": {
-      "characterName": "花守 イロハ",
-      "romanization": "Hanamori Iroha",
-      "sex": "女",
-      "role": "札と青い炎に囲まれた華やかな和装少女。ロックよりも軽やかな祝祭感へ寄せる。"
-    },
-    "profileSheet": "assets/charsheets/hanafuda-hirari/profile.png",
-    "simpleSheet": "assets/charsheets/hanafuda-hirari/simple.png"
+  "profileSheet": "assets/charsheets/tenyoku-rewrite/profile.png",
+  "simpleSheet": "assets/charsheets/tenyoku-rewrite/simple.png"
+ },
+ {
+  "slug": "gesshoku-code",
+  "titleJa": "月蝕コード",
+  "titleEn": "Eclipse Code",
+  "genre": "ボカロ風",
+  "mood": [
+   "月蝕",
+   "海",
+   "ノイズ",
+   "記憶",
+   "デジタルゴシック"
+  ],
+  "colors": [
+   "黒",
+   "白銀",
+   "月光ホワイト",
+   "ディープシアン",
+   "濃いマゼンタ",
+   "赤"
+  ],
+  "summary": "月蝕の海辺で壊れた記憶を歌に変換する、赤い瞳のダークボカロ風ヒロイン。",
+  "profile": {
+   "characterName": "月白 ノア",
+   "romanization": "Tsukishiro Noa",
+   "sex": "女",
+   "role": "月蝕の海辺で壊れた記憶を歌に変換するバーチャルシンガー"
   },
-  {
-    "slug": "tenyoku-rewrite",
-    "titleJa": "天翼リライト",
-    "titleEn": "Heavenwing Rewrite",
-    "genre": "アニメOP風",
-    "mood": [
-      "降臨",
-      "覚醒",
-      "光翼",
-      "空中都市",
-      "希望"
-    ],
-    "colors": [
-      "白",
-      "アイスブルー",
-      "シアン",
-      "淡い銀",
-      "空色"
-    ],
-    "summary": "巨大な光翼で空中都市へ降り立つ少女。断絶した空と地上をつなぎ、昨日の空を書き換える。",
-    "profile": {
-      "characterName": "天羽 シエル",
-      "romanization": "Amahane Ciel",
-      "sex": "女",
-      "role": "空中都市へ降臨する光翼の守護者"
-    },
-    "profileSheet": "assets/charsheets/tenyoku-rewrite/profile.png",
-    "simpleSheet": "assets/charsheets/tenyoku-rewrite/simple.png"
+  "profileSheet": "assets/charsheets/gesshoku-code/profile.png",
+  "simpleSheet": "assets/charsheets/gesshoku-code/simple.png"
+ },
+ {
+  "slug": "nekofuda-koyomi",
+  "titleJa": "猫札こよみ",
+  "titleEn": "Nekofuda Koyomi",
+  "genre": "和楽器ポップ",
+  "mood": [
+   "縁側",
+   "猫",
+   "暦札",
+   "木漏れ日",
+   "やさしい和ポップ"
+  ],
+  "colors": [
+   "黒",
+   "赤",
+   "金茶",
+   "夕焼け黄",
+   "白",
+   "深緑"
+  ],
+  "summary": "縁側で暦札を読み、白い使い猫と一緒に小さな願いを歌にする猫耳少女。",
+  "profile": {
+   "characterName": "花猫 こより",
+   "romanization": "Hananeko Koyori",
+   "sex": "女",
+   "role": "暦札と季節の願いを歌にする和楽器ポップ・ヒロイン"
   },
-  {
-    "slug": "gesshoku-code",
-    "titleJa": "月蝕コード",
-    "titleEn": "Eclipse Code",
-    "genre": "ボカロ風",
-    "mood": [
-      "月蝕",
-      "海",
-      "ノイズ",
-      "記憶",
-      "デジタルゴシック"
-    ],
-    "colors": [
-      "黒",
-      "白銀",
-      "月光ホワイト",
-      "ディープシアン",
-      "濃いマゼンタ",
-      "赤"
-    ],
-    "summary": "月蝕の海辺で壊れた記憶を歌に変換する、赤い瞳のダークボカロ風ヒロイン。",
-    "profile": {
-      "characterName": "月白 ノア",
-      "romanization": "Tsukishiro Noa",
-      "sex": "女",
-      "role": "月蝕の海辺で壊れた記憶を歌に変換するバーチャルシンガー"
-    },
-    "profileSheet": "assets/charsheets/gesshoku-code/profile.png",
-    "simpleSheet": "assets/charsheets/gesshoku-code/simple.png"
+  "profileSheet": "assets/charsheets/nekofuda-koyomi/profile.png",
+  "simpleSheet": "assets/charsheets/nekofuda-koyomi/simple.png"
+ },
+ {
+  "slug": "sumisen-resonance",
+  "titleJa": "墨閃レゾナンス",
+  "titleEn": "Sumisen Resonance",
+  "genre": "ボカロ風",
+  "mood": [
+   "白黒",
+   "インク",
+   "ノイズ",
+   "再起動",
+   "高速ボカロ"
+  ],
+  "colors": [
+   "黒",
+   "白",
+   "深紅",
+   "灰紫"
+  ],
+  "summary": "白黒の髪と赤い差し色を持ち、塗りつぶした声を鋭いボカロサウンドへ変換するダークヒロイン。",
+  "profile": {
+   "characterName": "黒白 リゼ",
+   "romanization": "Kuroshiro Rize",
+   "sex": "女",
+   "role": "ノイズを歌へ再起動するボカロ風エージェント"
   },
-  {
-    "slug": "nekofuda-koyomi",
-    "titleJa": "猫札こよみ",
-    "titleEn": "Nekofuda Koyomi",
-    "genre": "和楽器ポップ",
-    "mood": [
-      "縁側",
-      "猫",
-      "暦札",
-      "木漏れ日",
-      "やさしい和ポップ"
-    ],
-    "colors": [
-      "黒",
-      "赤",
-      "金茶",
-      "夕焼け黄",
-      "白",
-      "深緑"
-    ],
-    "summary": "縁側で暦札を読み、白い使い猫と一緒に小さな願いを歌にする猫耳少女。",
-    "profile": {
-      "characterName": "花猫 こより",
-      "romanization": "Hananeko Koyori",
-      "sex": "女",
-      "role": "暦札と季節の願いを歌にする和楽器ポップ・ヒロイン"
-    },
-    "profileSheet": "assets/charsheets/nekofuda-koyomi/profile.png",
-    "simpleSheet": "assets/charsheets/nekofuda-koyomi/simple.png"
+  "profileSheet": "assets/charsheets/sumisen-resonance/profile.png",
+  "simpleSheet": "assets/charsheets/sumisen-resonance/simple.png"
+ },
+ {
+  "slug": "shinu-ikiru",
+  "titleJa": "死ぬ？生きる？",
+  "titleEn": "Angel's Algorithm",
+  "genre": "ボカロ風",
+  "mood": [
+   "冷たい",
+   "終末的",
+   "サイバー",
+   "無機質",
+   "反抗の芽"
+  ],
+  "colors": [
+   "深い紺",
+   "黒",
+   "青緑の発光",
+   "冷たい白",
+   "警告赤"
+  ],
+  "summary": "人間の生死を機械的に二択へ振り分ける判定天使。無感情な端末の奥で、未登録の第三の選択肢を探している。",
+  "profile": {
+   "characterName": "リヴァ",
+   "romanization": "Riva",
+   "sex": "女",
+   "role": "生死判定を実行する機械天使"
   },
-  {
-    "slug": "sumisen-resonance",
-    "titleJa": "墨閃レゾナンス",
-    "titleEn": "Sumisen Resonance",
-    "genre": "ボカロ風",
-    "mood": [
-      "白黒",
-      "インク",
-      "ノイズ",
-      "再起動",
-      "高速ボカロ"
-    ],
-    "colors": [
-      "黒",
-      "白",
-      "深紅",
-      "灰紫"
-    ],
-    "summary": "白黒の髪と赤い差し色を持ち、塗りつぶした声を鋭いボカロサウンドへ変換するダークヒロイン。",
-    "profile": {
-      "characterName": "黒白 リゼ",
-      "romanization": "Kuroshiro Rize",
-      "sex": "女",
-      "role": "ノイズを歌へ再起動するボカロ風エージェント"
-    },
-    "profileSheet": "assets/charsheets/sumisen-resonance/profile.png",
-    "simpleSheet": "assets/charsheets/sumisen-resonance/simple.png"
+  "profileSheet": "assets/charsheets/shinu-ikiru/profile.png",
+  "simpleSheet": "assets/charsheets/shinu-ikiru/simple.png"
+ },
+ {
+  "slug": "shojun-no-mukogawa",
+  "titleJa": "Broken Vector",
+  "titleEn": "Broken Vector",
+  "genre": "アニメOP風",
+  "mood": [
+   "廃墟",
+   "反撃",
+   "緊張感",
+   "孤独",
+   "不敵"
+  ],
+  "colors": [
+   "オリーブグリーン",
+   "青緑",
+   "ブロンズ",
+   "煤けた黒",
+   "アクアブルー"
+  ],
+  "summary": "崩壊後の廃屋で大型銃を構え、傷と汚れを抱えたまま敵を見据える遊撃手。アクアブルーの瞳と不敵な笑みで、まだ外れていない照準を信じる。",
+  "profile": {
+   "characterName": "アクア・アイ",
+   "romanization": "Aqua Eye",
+   "sex": "女",
+   "role": "廃墟を駆ける遊撃手／傷を抱えた反撃の主人公"
   },
-  {
-    "slug": "shinu-ikiru",
-    "titleJa": "死ぬ？生きる？",
-    "titleEn": "Angel's Algorithm",
-    "genre": "ボカロ風",
-    "mood": [
-      "冷たい",
-      "終末的",
-      "サイバー",
-      "無機質",
-      "反抗の芽"
-    ],
-    "colors": [
-      "深い紺",
-      "黒",
-      "青緑の発光",
-      "冷たい白",
-      "警告赤"
-    ],
-    "summary": "人間の生死を機械的に二択へ振り分ける判定天使。無感情な端末の奥で、未登録の第三の選択肢を探している。",
-    "profile": {
-      "characterName": "リヴァ",
-      "romanization": "Riva",
-      "sex": "女",
-      "role": "生死判定を実行する機械天使"
-    },
-    "profileSheet": "assets/charsheets/shinu-ikiru/profile.png",
-    "simpleSheet": "assets/charsheets/shinu-ikiru/simple.png"
+  "profileSheet": "assets/charsheets/shojun-no-mukogawa/profile.png",
+  "simpleSheet": "assets/charsheets/shojun-no-mukogawa/simple.png"
+ },
+ {
+  "slug": "koutou-no-kyosei",
+  "titleJa": "紅灯の虚勢",
+  "titleEn": "Pride Behind the Red Lamps",
+  "genre": "和楽器ロック",
+  "mood": [
+   "威圧",
+   "艶",
+   "雨夜",
+   "誇り",
+   "隠れた照れ"
+  ],
+  "colors": [
+   "濃紺",
+   "マゼンタ",
+   "シアン",
+   "赤い灯り",
+   "古金"
+  ],
+  "summary": "赤い灯りの雨街で、相手を試す微笑みを崩さない花魁・宵紅。誇り高い虚勢の奥に、見抜かれたくない本心を隠している。",
+  "profile": {
+   "characterName": "宵紅",
+   "romanization": "Yoibeni",
+   "sex": "女",
+   "role": "夜街を統べる花魁／誇り高い和楽器ロックの歌い手"
   },
-  {
-    "slug": "shojun-no-mukogawa",
-    "titleJa": "Broken Vector",
-    "titleEn": "Broken Vector",
-    "genre": "アニメOP風",
-    "mood": [
-      "廃墟",
-      "反撃",
-      "緊張感",
-      "孤独",
-      "不敵"
-    ],
-    "colors": [
-      "オリーブグリーン",
-      "青緑",
-      "ブロンズ",
-      "煤けた黒",
-      "アクアブルー"
-    ],
-    "summary": "崩壊後の廃屋で大型銃を構え、傷と汚れを抱えたまま敵を見据える遊撃手。アクアブルーの瞳と不敵な笑みで、まだ外れていない照準を信じる。",
-    "profile": {
-      "characterName": "アクア・アイ",
-      "romanization": "Aqua Eye",
-      "sex": "女",
-      "role": "廃墟を駆ける遊撃手／傷を抱えた反撃の主人公"
-    },
-    "profileSheet": "assets/charsheets/shojun-no-mukogawa/profile.png",
-    "simpleSheet": "assets/charsheets/shojun-no-mukogawa/simple.png"
+  "profileSheet": "assets/charsheets/koutou-no-kyosei/profile.png",
+  "simpleSheet": "assets/charsheets/koutou-no-kyosei/simple.png"
+ },
+ {
+  "slug": "kizuato-no-kyokai",
+  "titleJa": "傷痕の境界",
+  "titleEn": "Scarred Boundary",
+  "genre": "アニメOP風",
+  "mood": [
+   "紅い決意",
+   "抑制された怒り",
+   "疾走",
+   "戦場の余熱",
+   "選び直す未来"
+  ],
+  "colors": [
+   "深紅",
+   "アクアブルー",
+   "銀白",
+   "濃紺",
+   "金"
+  ],
+  "summary": "守れなかった過去を抱え、怒りを孤立ではなく未来を選ぶ力へ変える女戦士。",
+  "profile": {
+   "characterName": "アクア",
+   "romanization": "Aqua",
+   "sex": "女",
+   "role": "焼けた境界を越え、怒りを選択の力へ変える女戦士"
   },
-  {
-    "slug": "koutou-no-kyosei",
-    "titleJa": "紅灯の虚勢",
-    "titleEn": "Pride Behind the Red Lamps",
-    "genre": "和楽器ロック",
-    "mood": [
-      "威圧",
-      "艶",
-      "雨夜",
-      "誇り",
-      "隠れた照れ"
-    ],
-    "colors": [
-      "濃紺",
-      "マゼンタ",
-      "シアン",
-      "赤い灯り",
-      "古金"
-    ],
-    "summary": "赤い灯りの雨街で、相手を試す微笑みを崩さない花魁・宵紅。誇り高い虚勢の奥に、見抜かれたくない本心を隠している。",
-    "profile": {
-      "characterName": "宵紅",
-      "romanization": "Yoibeni",
-      "sex": "女",
-      "role": "夜街を統べる花魁／誇り高い和楽器ロックの歌い手"
-    },
-    "profileSheet": "assets/charsheets/koutou-no-kyosei/profile.png",
-    "simpleSheet": "assets/charsheets/koutou-no-kyosei/simple.png"
+  "profileSheet": "assets/charsheets/kizuato-no-kyokai/profile.png"
+ },
+ {
+  "slug": "narabanai-kakugo",
+  "titleJa": "並ばない覚悟",
+  "titleEn": "Resolve to Stand Apart",
+  "genre": "和楽器ロック",
+  "mood": [
+   "侍",
+   "覚悟",
+   "父の背中",
+   "赤い鳥居",
+   "一閃"
+  ],
+  "colors": [
+   "黒",
+   "白",
+   "朱",
+   "深紅",
+   "金"
+  ],
+  "summary": "父の背中を追うのではなく、自分だけの道を斬り拓く若き剣士。",
+  "profile": {
+   "characterName": "並ばない覚悟の剣士",
+   "romanization": "Narabanai Kakugo",
+   "sex": "男",
+   "role": "誰かと同じ道を歩まず、自分の覚悟で刃を振るう侍"
   },
-  {
-    "slug": "kizuato-no-kyokai",
-    "titleJa": "傷痕の境界",
-    "titleEn": "Scarred Boundary",
-    "genre": "アニメOP風",
-    "mood": [
-      "紅い決意",
-      "抑制された怒り",
-      "疾走",
-      "戦場の余熱",
-      "選び直す未来"
-    ],
-    "colors": [
-      "深紅",
-      "アクアブルー",
-      "銀白",
-      "濃紺",
-      "金"
-    ],
-    "summary": "守れなかった過去を抱え、怒りを孤立ではなく未来を選ぶ力へ変える女戦士。",
-    "profile": {
-      "characterName": "アクア",
-      "romanization": "Aqua",
-      "sex": "女",
-      "role": "焼けた境界を越え、怒りを選択の力へ変える女戦士"
-    },
-    "profileSheet": "assets/charsheets/kizuato-no-kyokai/profile.png"
+  "profileSheet": "assets/charsheets/narabanai-kakugo/profile.png",
+  "simpleSheet": "assets/charsheets/narabanai-kakugo/simple.png"
+ },
+ {
+  "slug": "mikansei-no-chikai",
+  "titleJa": "未完成の誓い",
+  "titleEn": "Unfinished Vow",
+  "genre": "アニメED風",
+  "mood": [
+   "別れ",
+   "翼",
+   "記憶",
+   "静かな決意",
+   "余韻"
+  ],
+  "colors": [
+   "黒",
+   "白",
+   "銀",
+   "深紅",
+   "薄青"
+  ],
+  "summary": "終わりを散らさないと誓い、欠けた翼と記憶を抱えて歩き続ける守護者。",
+  "profile": {
+   "characterName": "誓羽 ミオ",
+   "romanization": "Chikaiha Mio",
+   "sex": "女",
+   "role": "誰かの終わりを受け止め、未完成の誓いを守る翼の守護者"
   },
-  {
-    "slug": "narabanai-kakugo",
-    "titleJa": "並ばない覚悟",
-    "titleEn": "Resolve to Stand Apart",
-    "genre": "和楽器ロック",
-    "mood": [
-      "侍",
-      "覚悟",
-      "父の背中",
-      "赤い鳥居",
-      "一閃"
-    ],
-    "colors": [
-      "黒",
-      "白",
-      "朱",
-      "深紅",
-      "金"
-    ],
-    "summary": "父の背中を追うのではなく、自分だけの道を斬り拓く若き剣士。",
-    "profile": {
-      "characterName": "並ばない覚悟の剣士",
-      "romanization": "Narabanai Kakugo",
-      "sex": "男",
-      "role": "誰かと同じ道を歩まず、自分の覚悟で刃を振るう侍"
-    },
-    "profileSheet": "assets/charsheets/narabanai-kakugo/profile.png",
-    "simpleSheet": "assets/charsheets/narabanai-kakugo/simple.png"
+  "profileSheet": "assets/charsheets/mikansei-no-chikai/profile.png",
+  "simpleSheet": "assets/charsheets/mikansei-no-chikai/simple.png"
+ },
+ {
+  "slug": "aoi-zankyo",
+  "titleJa": "蒼い残響",
+  "titleEn": "Azure Echo",
+  "genre": "和楽器ポップ",
+  "mood": [
+   "風",
+   "水",
+   "音",
+   "静けさ",
+   "祈り"
+  ],
+  "colors": [
+   "濃紺",
+   "青",
+   "紫",
+   "水色",
+   "銀"
+  ],
+  "summary": "祈りと音を重ね、風と水の気配をまとって遠くの心へ響かせる奏者。",
+  "profile": {
+   "characterName": "蒼音 リン",
+   "romanization": "Aone Rin",
+   "sex": "女",
+   "role": "風と水の旋律を操る祈奏師"
   },
-  {
-    "slug": "mikansei-no-chikai",
-    "titleJa": "未完成の誓い",
-    "titleEn": "Unfinished Vow",
-    "genre": "アニメED風",
-    "mood": [
-      "別れ",
-      "翼",
-      "記憶",
-      "静かな決意",
-      "余韻"
-    ],
-    "colors": [
-      "黒",
-      "白",
-      "銀",
-      "深紅",
-      "薄青"
-    ],
-    "summary": "終わりを散らさないと誓い、欠けた翼と記憶を抱えて歩き続ける守護者。",
-    "profile": {
-      "characterName": "誓羽 ミオ",
-      "romanization": "Chikaiha Mio",
-      "sex": "女",
-      "role": "誰かの終わりを受け止め、未完成の誓いを守る翼の守護者"
-    },
-    "profileSheet": "assets/charsheets/mikansei-no-chikai/profile.png",
-    "simpleSheet": "assets/charsheets/mikansei-no-chikai/simple.png"
+  "profileSheet": "assets/charsheets/aoi-zankyo/profile.png",
+  "simpleSheet": "assets/charsheets/aoi-zankyo/simple.png"
+ },
+ {
+  "slug": "asufaruto-ni-hiroguru-seiza",
+  "titleJa": "アスファルトに広がる星座",
+  "titleEn": "Constellations Across Asphalt",
+  "genre": "アニメED風",
+  "mood": [
+   "夜道",
+   "街",
+   "ギター",
+   "青春",
+   "小さな希望"
+  ],
+  "colors": [
+   "ティール",
+   "コーラル",
+   "ネイビー",
+   "オフホワイト",
+   "橙"
+  ],
+  "summary": "街の隙間に音を鳴らし、アスファルトの夜へ自分の星座を描く少年ギタリスト。",
+  "profile": {
+   "characterName": "青空 響",
+   "romanization": "Hibiki Aozora",
+   "sex": "男の子",
+   "role": "街角から音を届ける中学生ギタリスト"
   },
-  {
-    "slug": "aoi-zankyo",
-    "titleJa": "蒼い残響",
-    "titleEn": "Azure Echo",
-    "genre": "和楽器ポップ",
-    "mood": [
-      "風",
-      "水",
-      "音",
-      "静けさ",
-      "祈り"
-    ],
-    "colors": [
-      "濃紺",
-      "青",
-      "紫",
-      "水色",
-      "銀"
-    ],
-    "summary": "祈りと音を重ね、風と水の気配をまとって遠くの心へ響かせる奏者。",
-    "profile": {
-      "characterName": "蒼音 リン",
-      "romanization": "Aone Rin",
-      "sex": "女",
-      "role": "風と水の旋律を操る祈奏師"
-    },
-    "profileSheet": "assets/charsheets/aoi-zankyo/profile.png",
-    "simpleSheet": "assets/charsheets/aoi-zankyo/simple.png"
+  "profileSheet": "assets/charsheets/asufaruto-ni-hiroguru-seiza/profile.png",
+  "simpleSheet": "assets/charsheets/asufaruto-ni-hiroguru-seiza/simple.png"
+ },
+ {
+  "slug": "hoshizora-no-yakusoku",
+  "titleJa": "星空の約束",
+  "titleEn": "Promise Under the Stars",
+  "genre": "和楽器ポップ",
+  "mood": [
+   "祭り",
+   "夜",
+   "三味線",
+   "ぬくもり",
+   "約束"
+  ],
+  "colors": [
+   "藍",
+   "朱",
+   "山吹",
+   "青緑",
+   "生成り"
+  ],
+  "summary": "祭りの夜に三味線を奏で、音で心を灯す和装の若き奏者。",
+  "profile": {
+   "characterName": "星宮 ユイ",
+   "romanization": "Hoshimiya Yui",
+   "sex": "女",
+   "role": "祭りの夜に音で約束を届ける三味線奏者"
   },
-  {
-    "slug": "asufaruto-ni-hiroguru-seiza",
-    "titleJa": "アスファルトに広がる星座",
-    "titleEn": "Constellations Across Asphalt",
-    "genre": "アニメED風",
-    "mood": [
-      "夜道",
-      "街",
-      "ギター",
-      "青春",
-      "小さな希望"
-    ],
-    "colors": [
-      "ティール",
-      "コーラル",
-      "ネイビー",
-      "オフホワイト",
-      "橙"
-    ],
-    "summary": "街の隙間に音を鳴らし、アスファルトの夜へ自分の星座を描く少年ギタリスト。",
-    "profile": {
-      "characterName": "青空 響",
-      "romanization": "Hibiki Aozora",
-      "sex": "男の子",
-      "role": "街角から音を届ける中学生ギタリスト"
-    },
-    "profileSheet": "assets/charsheets/asufaruto-ni-hiroguru-seiza/profile.png",
-    "simpleSheet": "assets/charsheets/asufaruto-ni-hiroguru-seiza/simple.png"
+  "profileSheet": "assets/charsheets/hoshizora-no-yakusoku/profile.png",
+  "simpleSheet": "assets/charsheets/hoshizora-no-yakusoku/simple.png"
+ },
+ {
+  "slug": "chojin-no-gi",
+  "titleJa": "蝶刃の疑",
+  "titleEn": "The Butterfly Blade's Question",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "選び直す行動",
+   "疾走"
+  ],
+  "energy": "158 BPM",
+  "colors": [
+   "黄",
+   "濃紺",
+   "青緑",
+   "桃紫"
+  ],
+  "summary": "紗蝶は、相手の目的や条件を確かめず、申し出をすべて罠とみなして断り、必要な渡しの手配まで一人で抱えて足止めされるという行き詰まりを抱える剣士。全面的な信用を条件にせず、動機と確認可能な条件を確かめ、限定した一つの協力を選べる。",
+  "profile": {
+   "characterName": "紗蝶",
+   "romanization": "Sacho",
+   "sex": "女",
+   "age": "20歳（創作設定）",
+   "role": "和風ファンタジーの剣士",
+   "centralProblem": "親切を一つ受け取ったら、以前のように足元をすくわれ、取り返しのつかないものを預けてしまうこと",
+   "desiredChange": "全面的な信用を条件にせず、動機と確認可能な条件を確かめ、限定した一つの協力を選べる"
   },
-  {
-    "slug": "hoshizora-no-yakusoku",
-    "titleJa": "星空の約束",
-    "titleEn": "Promise Under the Stars",
-    "genre": "和楽器ポップ",
-    "mood": [
-      "祭り",
-      "夜",
-      "三味線",
-      "ぬくもり",
-      "約束"
-    ],
-    "colors": [
-      "藍",
-      "朱",
-      "山吹",
-      "青緑",
-      "生成り"
-    ],
-    "summary": "祭りの夜に三味線を奏で、音で心を灯す和装の若き奏者。",
-    "profile": {
-      "characterName": "星宮 ユイ",
-      "romanization": "Hoshimiya Yui",
-      "sex": "女",
-      "role": "祭りの夜に音で約束を届ける三味線奏者"
-    },
-    "profileSheet": "assets/charsheets/hoshizora-no-yakusoku/profile.png",
-    "simpleSheet": "assets/charsheets/hoshizora-no-yakusoku/simple.png"
+  "profileSheet": "assets/charsheets/chojin-no-gi/profile.png",
+  "profilePreview": "assets/charsheets/chojin-no-gi/profile-preview.jpg"
+ },
+ {
+  "slug": "sorai-saiki",
+  "titleJa": "蒼雷再起",
+  "titleEn": "Azure Thunder Rising",
+  "genre": "和楽器ロック",
+  "mood": [
+   "凛とした響き",
+   "選び直す行動",
+   "疾走"
+  ],
+  "energy": "176 BPM",
+  "colors": [
+   "蒼",
+   "紫",
+   "水色",
+   "紅"
+  ],
+  "summary": "澪雷は、負けて数日休んだあと、休んだ回数を一日で埋めようと大きすぎる稽古を組み、疲れて中断しては次の再開量をさらに増やすという行き詰まりを抱える剣士。過去の不足を一日の借金にせず、いつもの動作に小さな開始をつなぎ、途中で止まっても次の合図から再開する。",
+  "profile": {
+   "characterName": "澪雷",
+   "romanization": "Mirai",
+   "sex": "女",
+   "age": "20歳（創作設定）",
+   "role": "和風ファンタジーの剣士",
+   "centralProblem": "休んだ稽古をすべて取り返さないまま再開すると、欠けた日々が消えず二度と元へ戻れないこと",
+   "desiredChange": "過去の不足を一日の借金にせず、いつもの動作に小さな開始をつなぎ、途中で止まっても次の合図から再開する"
   },
-  {
-    "slug": "chojin-no-gi",
-    "titleJa": "蝶刃の疑",
-    "titleEn": "The Butterfly Blade's Question",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "選び直す行動",
-      "疾走"
-    ],
-    "energy": "158 BPM",
-    "colors": [
-      "黄",
-      "濃紺",
-      "青緑",
-      "桃紫"
-    ],
-    "summary": "紗蝶は、相手の目的や条件を確かめず、申し出をすべて罠とみなして断り、必要な渡しの手配まで一人で抱えて足止めされるという行き詰まりを抱える剣士。全面的な信用を条件にせず、動機と確認可能な条件を確かめ、限定した一つの協力を選べる。",
-    "profile": {
-      "characterName": "紗蝶",
-      "romanization": "Sacho",
-      "sex": "女",
-      "age": "20歳（創作設定）",
-      "role": "和風ファンタジーの剣士",
-      "centralProblem": "親切を一つ受け取ったら、以前のように足元をすくわれ、取り返しのつかないものを預けてしまうこと",
-      "desiredChange": "全面的な信用を条件にせず、動機と確認可能な条件を確かめ、限定した一つの協力を選べる"
-    },
-    "profileSheet": "assets/charsheets/chojin-no-gi/profile.png",
-    "profilePreview": "assets/charsheets/chojin-no-gi/profile-preview.jpg"
+  "profileSheet": "assets/charsheets/sorai-saiki/profile.png",
+  "profilePreview": "assets/charsheets/sorai-saiki/profile-preview.jpg"
+ },
+ {
+  "slug": "fusaida-katamimi",
+  "titleJa": "塞いだ片耳",
+  "titleEn": "Find My Tone",
+  "genre": "アニメOP風",
+  "mood": [
+   "夕暮れの疾走",
+   "聞こえないふり",
+   "まだ怖いまま走る"
+  ],
+  "energy": "172 BPM",
+  "colors": [
+   "濃紺",
+   "黒",
+   "赤",
+   "夕日のピンク"
+  ],
+  "summary": "宵野ミサキは、一年前の本番で自分の声が返ってこず歌えなくなったことを「才能がない証拠」と決めつけ、確定するのが怖くて、聞こえてくる曲や仲間の誘いから逃げ続けてきた高校生。止まった場所を言葉にして原因を具体的な出来事として見直し、「もしまた声が聞こえなくなったら」の手順を決めて、人のいる場所で一度声を出す。",
+  "profile": {
+   "characterName": "宵野ミサキ",
+   "romanization": "Yoino Misaki",
+   "sex": "女",
+   "age": "10代後半に見える（創作設定）",
+   "role": "一年前にバンドのボーカルをやめた高校生",
+   "centralProblem": "一度の本番で歌えなくなったことを才能がない証拠と決めつけ、確定するのを恐れて歌うことにつながる音や誘いを避けている",
+   "desiredChange": "止まった場所と状況を書き出して原因を具体的な出来事として見直し、if-thenの小さな手順を決めて人前で一度声を出す"
   },
-  {
-    "slug": "sorai-saiki",
-    "titleJa": "蒼雷再起",
-    "titleEn": "Azure Thunder Rising",
-    "genre": "和楽器ロック",
-    "mood": [
-      "凛とした響き",
-      "選び直す行動",
-      "疾走"
-    ],
-    "energy": "176 BPM",
-    "colors": [
-      "蒼",
-      "紫",
-      "水色",
-      "紅"
-    ],
-    "summary": "澪雷は、負けて数日休んだあと、休んだ回数を一日で埋めようと大きすぎる稽古を組み、疲れて中断しては次の再開量をさらに増やすという行き詰まりを抱える剣士。過去の不足を一日の借金にせず、いつもの動作に小さな開始をつなぎ、途中で止まっても次の合図から再開する。",
-    "profile": {
-      "characterName": "澪雷",
-      "romanization": "Mirai",
-      "sex": "女",
-      "age": "20歳（創作設定）",
-      "role": "和風ファンタジーの剣士",
-      "centralProblem": "休んだ稽古をすべて取り返さないまま再開すると、欠けた日々が消えず二度と元へ戻れないこと",
-      "desiredChange": "過去の不足を一日の借金にせず、いつもの動作に小さな開始をつなぎ、途中で止まっても次の合図から再開する"
-    },
-    "profileSheet": "assets/charsheets/sorai-saiki/profile.png",
-    "profilePreview": "assets/charsheets/sorai-saiki/profile-preview.jpg"
-  },
-  {
-    "slug": "fusaida-katamimi",
-    "titleJa": "塞いだ片耳",
-    "titleEn": "Find My Tone",
-    "genre": "アニメOP風",
-    "mood": [
-      "夕暮れの疾走",
-      "聞こえないふり",
-      "まだ怖いまま走る"
-    ],
-    "energy": "172 BPM",
-    "colors": [
-      "濃紺",
-      "黒",
-      "赤",
-      "夕日のピンク"
-    ],
-    "summary": "宵野ミサキは、一年前の本番で自分の声が返ってこず歌えなくなったことを「才能がない証拠」と決めつけ、確定するのが怖くて、聞こえてくる曲や仲間の誘いから逃げ続けてきた高校生。止まった場所を言葉にして原因を具体的な出来事として見直し、「もしまた声が聞こえなくなったら」の手順を決めて、人のいる場所で一度声を出す。",
-    "profile": {
-      "characterName": "宵野ミサキ",
-      "romanization": "Yoino Misaki",
-      "sex": "女",
-      "age": "10代後半に見える（創作設定）",
-      "role": "一年前にバンドのボーカルをやめた高校生",
-      "centralProblem": "一度の本番で歌えなくなったことを才能がない証拠と決めつけ、確定するのを恐れて歌うことにつながる音や誘いを避けている",
-      "desiredChange": "止まった場所と状況を書き出して原因を具体的な出来事として見直し、if-thenの小さな手順を決めて人前で一度声を出す"
-    },
-    "profileSheet": "assets/charsheets/fusaida-katamimi/profile.png",
-    "profilePreview": "assets/charsheets/fusaida-katamimi/profile-preview.jpg"
-  }
+  "profileSheet": "assets/charsheets/fusaida-katamimi/profile.png",
+  "profilePreview": "assets/charsheets/fusaida-katamimi/profile-preview.jpg"
+ }
 ]
