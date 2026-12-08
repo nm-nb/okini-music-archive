@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>千手繚乱</title>
+<meta name="claude:search" content="フルカラー漫画「千手繚乱」を1枚ずつめくって読むスライド。ボタン・矢印キー・スワイプでめくれる。">
+<style>
+/* VOICE: 静かな漫画ビューア。絵が主役
+   IDEA: 夜の読書灯の下でめくる単行本
+   PICTURE: ページそのもの（画面の高さいっぱい）
+   COLOUR and TYPE: 墨色の地、白い字、青緑のしるし1色 / Noto Sans JP
+   LAYOUT: 上に細い帯（ページ番号）、中央にページ、下に一覧 */
+:root{color-scheme:dark;--bg:#0d0f14;--ink:#eef1f5;--dim:#8a93a3;--acc:#3fe0c8}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Noto Sans JP",system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+header{display:flex;align-items:center;gap:12px;padding:8px 14px;flex:none}
+header h1{font-size:15px;font-weight:600;margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.links{display:flex;gap:10px;font-size:13px;white-space:nowrap}.links a{color:var(--acc);text-decoration:none}.links a:hover{text-decoration:underline}
+#no{font-variant-numeric:tabular-nums;font-size:17px;white-space:nowrap}
+#no b{color:var(--acc);font-size:22px}
+.deck{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 8px;position:relative}
+.slide img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 6px 30px #000a;background:#222}
+.cap{position:absolute;left:14px;bottom:10px;background:#000b;padding:2px 10px;border-radius:12px;font-size:13px;color:var(--ink)}
+.nav{position:fixed;top:50%;transform:translateY(-50%);width:52px;height:88px;border:0;border-radius:10px;background:#0008;color:#fff;font-size:28px;cursor:pointer}
+.nav:hover{background:#000c}.nav:focus-visible,.th:focus-visible{outline:2px solid var(--acc)}
+#prev{left:6px}#next{right:6px}
+.strip{flex:none;display:flex;gap:6px;overflow-x:auto;padding:8px 10px 10px}
+.th{flex:none;width:46px;height:64px;padding:0;border:2px solid transparent;border-radius:4px;background:#222 center/cover;cursor:pointer;position:relative}
+.th span{position:absolute;right:2px;bottom:1px;font-size:11px;background:#000a;padding:0 3px;border-radius:3px;color:#fff}
+.th.on{border-color:var(--acc)}
+@media(max-width:600px){.nav{width:40px;height:70px;font-size:22px}.cap{display:none}}
+@media(prefers-reduced-motion:reduce){.deck{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><h1>千手繚乱 — 漫画（全15ページ）</h1><nav class="links"><a href="../../charsheets/senju-ryoran/">キャラ</a><a href="https://www.pixiv.net/artworks/152997204" target="_blank" rel="noopener">pixiv</a><a href="https://youtu.be/fVhUYGQmuTQ" target="_blank" rel="noopener">曲・MV</a></nav><div id="no"><b>1</b> / 15</div></header>
+<div class="deck" id="deck"></div>
+<button class="nav" id="prev" aria-label="前のページ">‹</button>
+<button class="nav" id="next" aria-label="次のページ">›</button>
+<div class="strip" id="strip"></div>
+<script>
+{
+const caps=["表紙", "1ページ", "2ページ", "3ページ", "4ページ", "5ページ", "6ページ", "7ページ", "8ページ", "9ページ", "10ページ", "11ページ", "12ページ", "13ページ", "14ページ"];
+const src=i=>'img/p'+String(i+1).padStart(2,'0')+'.jpg';
+const deck=document.getElementById('deck'),strip=document.getElementById('strip'),no=document.getElementById('no');
+deck.innerHTML=caps.map((c,i)=>`<div class="slide" id="s${i}"><img src="${src(i)}" alt="${i+1}枚目 ${c}" ${i>2?'loading="lazy"':''}><div class="cap">${i+1}枚目　${c}</div></div>`).join('');
+strip.innerHTML=caps.map((c,i)=>`<button class="th" data-i="${i}" style="background-image:url(${src(i)})" aria-label="${i+1}枚目へ"><span>${i+1}</span></button>`).join('');
+let cur=0;
+const go=i=>{i=Math.max(0,Math.min(caps.length-1,i));deck.children[i].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})};
+const mark=i=>{cur=i;no.innerHTML=`<b>${i+1}</b> / ${caps.length}`;strip.querySelectorAll('.th').forEach((t,k)=>t.classList.toggle('on',k===i));strip.children[i].scrollIntoView({inline:'nearest',block:'nearest'});try{localStorage.setItem('manga-senju-ryoran',i)}catch(e){}};
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>.6)mark(+e.target.id.slice(1))},{root:deck,threshold:[.6]});
+[...deck.children].forEach(s=>io.observe(s));
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+strip.onclick=e=>{const b=e.target.closest('.th');if(b)go(+b.dataset.i)};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+mark(0);
+let saved=0;try{saved=+localStorage.getItem('manga-senju-ryoran')||0}catch(e){}
+if(saved)setTimeout(()=>deck.children[saved].scrollIntoView({inline:'center',block:'nearest'}),50);
+}
+</script>
+</body>
+</html>
