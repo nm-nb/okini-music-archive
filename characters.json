@@ -1,5 +1,39 @@
 [
  {
+  "slug": "hibike-yugure-no-kanata-e",
+  "titleJa": "響け夕暮れの彼方へ",
+  "titleEn": "Beyond the Twilight",
+  "genre": "和楽器ポップ",
+  "mood": [
+   "冬の夕暮れの静けさ",
+   "遠くまで響く三味線",
+   "春を呼ぶ明るさ"
+  ],
+  "energy": "150 BPM",
+  "colors": [
+   "紺",
+   "紫",
+   "雪白",
+   "墨",
+   "青緑",
+   "紅"
+  ],
+  "summary": "千鶴（ちづる）は、雪深い山あいの城下に住む若い武家の妻。秋に戦へ出た夫・朔之進と「夕暮れにあの曲を弾いていてくれ」と約束し、毎日夕暮れに三味線を弾いて帰りを待っている。夫が苦しんでいるかもしれないのに笑うのは裏切りだと思い込み、二人の明るい曲まで泣くように遅く弾いてしまっていたが、夫を想う気持ちのまま、夫が好きだった明るく跳ねる弾き方を取り戻していく。",
+  "profile": {
+   "characterName": "千鶴",
+   "romanization": "Chizuru",
+   "sex": "女",
+   "age": "20歳くらい（創作設定）",
+   "role": "三味線が上手い若い武家の妻",
+   "centralProblem": "戦に出た夫が苦しんでいるかもしれないのに、自分が笑ったり楽しんだりするのは裏切りだと思い、喜びを自分に禁じている",
+   "desiredChange": "夫を大事に想う気持ちのまま、夫が好きだった明るく速い弾き方で曲を弾けるようになる"
+  },
+  "profileSheet": "assets/charsheets/hibike-yugure-no-kanata-e/profile.png",
+  "profilePreview": "assets/charsheets/hibike-yugure-no-kanata-e/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/hibike-yugure-no-kanata-e/simple.png",
+  "simplePreview": "assets/charsheets/hibike-yugure-no-kanata-e/simple-preview.jpg"
+ },
+ {
   "slug": "chiisana-shugosha",
   "titleJa": "小さな守護者",
   "titleEn": "Tiny Guardian",
