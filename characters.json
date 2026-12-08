@@ -1,5 +1,38 @@
 [
  {
+  "slug": "amane-no-hikari",
+  "titleJa": "天音のひかり",
+  "titleEn": "Ray of Healing",
+  "genre": "和楽器ポップ",
+  "mood": [
+   "叩き直す応援歌",
+   "朱と金",
+   "跳ねる撥さばき"
+  ],
+  "energy": "110 BPM",
+  "colors": [
+   "朱",
+   "金",
+   "黒",
+   "青緑",
+   "白"
+  ],
+  "summary": "ひかりは、三味線ひとつで戦乱の世に降りてきた型破りな癒しの神。人々が祈りを忘れ、天上の高殿が崩れかけるのに我慢できず、雲を蹴破って地上へ。道中、救いばかりを乞って泥に伏せる男を三味線で殴り飛ばし、その一撃で怠け心を砕いて自分の足で立たせる。目指すは戦の火元、「悪ガキども」の本陣。",
+  "profile": {
+   "characterName": "ひかり",
+   "romanization": "Hikari",
+   "sex": "女",
+   "age": "不詳（見た目は10代後半・創作設定）",
+   "role": "三味線を弾く癒しの神",
+   "centralProblem": "祈りの代わりに怒号ばかりが届き、神の癒しが壊れる速さに追いつかない",
+   "desiredChange": "甘やかすのではなく、自分の足で立つ力を音で呼び起こして背中を押す"
+  },
+  "profileSheet": "assets/charsheets/amane-no-hikari/profile.png",
+  "profilePreview": "assets/charsheets/amane-no-hikari/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/amane-no-hikari/simple.png",
+  "simplePreview": "assets/charsheets/amane-no-hikari/simple-preview.jpg"
+ },
+ {
   "slug": "5cm-no-shakai",
   "titleJa": "5センチの社会",
   "titleEn": "Five Centimeters to Society",
