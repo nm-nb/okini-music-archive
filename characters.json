@@ -1,5 +1,38 @@
 [
  {
+  "slug": "senju-ryoran",
+  "titleJa": "千手繚乱",
+  "titleEn": "Thousand Hands, One Will",
+  "genre": "アニメOP風",
+  "mood": [
+   "不敵な笑み",
+   "千の手駒",
+   "疾走バトル"
+  ],
+  "energy": "162 BPM",
+  "colors": [
+   "赤",
+   "黒",
+   "青緑",
+   "金",
+   "生成り"
+  ],
+  "summary": "九条紬（くじょう つむぎ・名前は仮）は、現代と古い日本が重なる、今よりずっと文明の進んだ街で、一般の人には見えない妖魔と戦う少女。生成りの紙札と青緑に光る符を手駒として率い、自分の位置を分析したうえで、何をどう動かせば勝てるかをひたすら突き詰める。予想外のことが起きても勝てるように、使える手駒は全部使って勝ちにいく。",
+  "profile": {
+   "characterName": "九条 紬",
+   "romanization": "Kujo Tsumugi",
+   "sex": "女",
+   "age": "10代（創作設定）",
+   "role": "手駒の妖魔を率いて戦う札使いの少女",
+   "centralProblem": "どれだけ勝ち筋を読み切っても、予想外のことは必ず起きる",
+   "desiredChange": "手駒それぞれの役割を整理した布陣を組み、負けの原因を先に洗い出して、予想外が起きても勝てる状態で全力を尽くす"
+  },
+  "profileSheet": "assets/charsheets/senju-ryoran/profile.png",
+  "profilePreview": "assets/charsheets/senju-ryoran/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/senju-ryoran/simple.png",
+  "simplePreview": "assets/charsheets/senju-ryoran/simple-preview.jpg"
+ },
+ {
   "slug": "amane-no-hikari",
   "titleJa": "天音のひかり",
   "titleEn": "Ray of Healing",
