@@ -1,5 +1,38 @@
 [
  {
+  "slug": "chiisana-shugosha",
+  "titleJa": "小さな守護者",
+  "titleEn": "Tiny Guardian",
+  "genre": "アニメOP風",
+  "mood": [
+   "青空と海の疾走",
+   "名乗らない強さ",
+   "置き去りにした剣"
+  ],
+  "energy": "176 BPM",
+  "colors": [
+   "青",
+   "白",
+   "茶",
+   "赤",
+   "水色"
+  ],
+  "summary": "コハクは、空と海が続く世界で、目立たないよう魔法で小さな女の子の姿になっている手練れの冒険者。表では無名だが、裏では「世界で一番強い」とひそかに知られる。誰かが危ないときだけ遠くから大剣を投げて助け、礼を言われる前に姿を消す。名前を知られて「次も必ず来てくれる」と期待されることを恐れ、守った人に何も約束しないまま来たが、できることとできないことを自分の言葉で伝え、その場に残ることを選ぶ。",
+  "profile": {
+   "characterName": "コハク",
+   "romanization": "Kohaku",
+   "sex": "女",
+   "age": "見た目は6〜8歳くらい（創作設定）",
+   "role": "正体を隠した大剣使いの冒険者",
+   "centralProblem": "名前を知られて期待され、応えられなかったときに人を見捨てたことになるのが怖くて、助けては黙って去る",
+   "desiredChange": "自分にできること・できないことを自分の言葉で伝え、黙って去らずにその場に残る"
+  },
+  "profileSheet": "assets/charsheets/chiisana-shugosha/profile.png",
+  "profilePreview": "assets/charsheets/chiisana-shugosha/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/chiisana-shugosha/simple.png",
+  "simplePreview": "assets/charsheets/chiisana-shugosha/simple-preview.jpg"
+ },
+ {
   "slug": "senju-ryoran",
   "titleJa": "千手繚乱",
   "titleEn": "Thousand Hands, One Will",
