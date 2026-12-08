@@ -1,5 +1,37 @@
 [
  {
+  "slug": "5cm-no-shakai",
+  "titleJa": "5センチの社会",
+  "titleEn": "Five Centimeters to Society",
+  "genre": "ボカロ風",
+  "mood": [
+   "ネタ曲",
+   "生活力ゼロ",
+   "爆音重低音"
+  ],
+  "energy": "138 BPM",
+  "colors": [
+   "ミントブルー",
+   "白",
+   "黒",
+   "淡い黄"
+  ],
+  "summary": "蒼井ノト（あおい のと）は、地上40階のタワーマンションに住む大学4年生（留年見込み）。掃除も洗濯も就活もできず、社会との接点は置き配を受け取るドアの5センチのすき間だけ。けれどその正体は、顔を出さない天才ボカロP「NOTO」。散らかった部屋の真ん中で、情けない自分ごと爆音のビートに変えて鳴らし続ける。",
+  "profile": {
+   "characterName": "蒼井ノト",
+   "romanization": "Aoi Noto",
+   "sex": "女",
+   "age": "22歳（創作設定）",
+   "role": "顔を出さない天才ボカロP・トラックメイカー",
+   "centralProblem": "才能と収入はあるのに、生活と社会との関わりがまったく成り立たない",
+   "desiredChange": "ダメな自分を否定せず、そのままネタにして爆音で鳴らし切る"
+  },
+  "profileSheet": "assets/charsheets/5cm-no-shakai/profile.png",
+  "profilePreview": "assets/charsheets/5cm-no-shakai/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/5cm-no-shakai/simple.png",
+  "simplePreview": "assets/charsheets/5cm-no-shakai/simple-preview.jpg"
+ },
+ {
   "slug": "shiragiku-zanka",
   "titleJa": "白菊斬華",
   "titleEn": "Severed Bloom of the White Chrysanthemum",
