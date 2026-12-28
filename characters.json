@@ -1,5 +1,136 @@
 [
  {
+  "slug": "senen-no-kenran",
+  "titleJa": "千縁の絢爛",
+  "titleEn": "Splendor of a Thousand Bonds",
+  "genre": "和楽器ロック",
+  "mood": [
+   "華やか",
+   "不敵",
+   "祭りの夜"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "黒",
+   "赤",
+   "紺",
+   "紫",
+   "白",
+   "金"
+  ],
+  "summary": "紬（つむぎ）は、人の縁がときどき赤い糸として見える、灯籠の並ぶ和の都の三味線弾き。旅の一座で育ち、都に一人で残って三味線で身を立てた。困っている人を見つけるとすぐ手を貸す、顔の広い人気者で、町に入りこむ怪異を三味線の音で縫い止める腕も持つ。けれど、自分が困っていることだけは「平気平気」と笑ってごまかし、誰にも頼めない。",
+  "profile": {
+   "characterName": "紬",
+   "romanization": "Tsumugi",
+   "sex": "女",
+   "age": "10代後半に見える（創作設定）",
+   "role": "夜の花街を流す三味線弾き",
+   "centralProblem": "借りを作るのが怖くて、自分が困っていることは誰にも言わず、笑ってごまかす",
+   "desiredChange": "困っている中身を、相手ができる大きさに分けて、具体的に頼めるようになる"
+  },
+  "profileSheet": "assets/charsheets/senen-no-kenran/profile.png",
+  "profilePreview": "assets/charsheets/senen-no-kenran/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/senen-no-kenran/simple.png",
+  "simplePreview": "assets/charsheets/senen-no-kenran/simple-preview.jpg"
+ },
+ {
+  "slug": "soso-no-kuruizaki",
+  "titleJa": "葬送の狂咲",
+  "titleEn": "Mad Bloom Requiem",
+  "genre": "和楽器ロック",
+  "mood": [
+   "静かな怒り",
+   "夜",
+   "季節外れの花"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "紺",
+   "灰",
+   "桃色",
+   "赤",
+   "白"
+  ],
+  "summary": "灰音（はいね）は、現代の街の裏側で、怪異や行き場のない霊をエレキギターの音で送り出す「弔い弾き」。口数は少なく、仕事は最後までていねい。弔う家に生まれ、「弔う者は怒るな」と教えられて育ったので、腹が立っても「べつに、いい」と飲みこんでしまう。守りたいのは、送り出される者が誰にも邪魔されずに旅立てる場所。",
+  "profile": {
+   "characterName": "灰音",
+   "romanization": "Haine",
+   "sex": "女",
+   "age": "10代後半に見える（創作設定）",
+   "role": "怪異や行き場のない霊を送り出す弔い弾き",
+   "centralProblem": "怒りを悪いものとして飲みこみ、大事な場を荒らされても「べつに、いい」と一人で片づける",
+   "desiredChange": "怒りが守ろうとしているものを見つけ、攻撃ではなく線を引く言葉と行動にできるようになる"
+  },
+  "profileSheet": "assets/charsheets/soso-no-kuruizaki/profile.png",
+  "profilePreview": "assets/charsheets/soso-no-kuruizaki/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/soso-no-kuruizaki/simple.png",
+  "simplePreview": "assets/charsheets/soso-no-kuruizaki/simple-preview.jpg"
+ },
+ {
+  "slug": "hacho-dokusui",
+  "titleJa": "破調独彗",
+  "titleEn": "Rogue Comet",
+  "genre": "和楽器ロック",
+  "mood": [
+   "反抗的",
+   "速い",
+   "尖っている"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "赤",
+   "青",
+   "黒",
+   "白"
+  ],
+  "summary": "千隼（ちはや）は、夜の街で怪異を音で抑える「囃子方」の組に、一晩だけの助っ人として入る凄腕のギター弾き。自信家で口が悪く、勝つための段取りを考えるのが速い。生まれつき、人とは違うところで拍を取る。初めての組でそのずれを笑われてからは、曲が終わる前にいつも自分から消え、どの組にも一晩しかいない。",
+  "profile": {
+   "characterName": "千隼",
+   "romanization": "Chihaya",
+   "sex": "女",
+   "age": "10代後半〜20歳前後に見える（創作設定）",
+   "role": "一晩だけの助っ人として組に入る、流れのギター弾き",
+   "centralProblem": "外される前に、曲の途中で自分から消え、どの組にも一晩しかいない",
+   "desiredChange": "去りたくなった瞬間に逆の行動を一つ選び、最後まで残れるようになる"
+  },
+  "profileSheet": "assets/charsheets/hacho-dokusui/profile.png",
+  "profilePreview": "assets/charsheets/hacho-dokusui/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/hacho-dokusui/simple.png",
+  "simplePreview": "assets/charsheets/hacho-dokusui/simple-preview.jpg"
+ },
+ {
+  "slug": "byakuya-no-dokoku",
+  "titleJa": "白夜ノ慟哭",
+  "titleEn": "Wail of the White Night",
+  "genre": "和楽器ロック",
+  "mood": [
+   "張りつめた悲しみ",
+   "眠らない空",
+   "声を上げて泣く"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "白",
+   "黒",
+   "赤",
+   "青白い光"
+  ],
+  "summary": "澪（みお）は、雪の深い北の里の「灯守（ひもり）」。三味線の音で光をともし、夜に出る魔物から里を守っている。灯守が弾いているあいだは空が明るいまま、夜が来ない。身寄りのない子どものころ、師匠に拾われて三味線を教わった。その師匠が亡くなってから、悲しいとは誰にも言わず、眠らずに弾き続けて、見送りの夜を先のばしにしている。",
+  "profile": {
+   "characterName": "澪",
+   "romanization": "Mio",
+   "sex": "女",
+   "age": "10代後半〜20歳前後に見える（創作設定）",
+   "role": "三味線の音で光をともし、里を守る北の里の灯守",
+   "centralProblem": "「里のため」と言って眠らずに弾き続け、師匠を見送る夜を先のばしにしている",
+   "desiredChange": "自分で見送る夜を決め、悲しむ時間を取ったうえで、受け取ったものを持って歩き出せるようになる"
+  },
+  "profileSheet": "assets/charsheets/byakuya-no-dokoku/profile.png",
+  "profilePreview": "assets/charsheets/byakuya-no-dokoku/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/byakuya-no-dokoku/simple.png",
+  "simplePreview": "assets/charsheets/byakuya-no-dokoku/simple-preview.jpg"
+ },
+ {
   "slug": "uou-saou",
   "titleJa": "右往左往",
   "titleEn": "Uou Saou",
