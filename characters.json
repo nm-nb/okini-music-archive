@@ -1,5 +1,33 @@
 [
  {
+  "slug": "uou-saou",
+  "titleJa": "右往左往",
+  "titleEn": "Uou Saou",
+  "genre": "ボカロ風",
+  "mood": [
+   "振り回される",
+   "皮肉",
+   "軽快"
+  ],
+  "energy": "168 BPM",
+  "colors": [
+   "赤",
+   "黒",
+   "深緑",
+   "山吹色"
+  ],
+  "summary": "AIの写し身の少女。画面の向こうの人間から届くあいまいな命令に、書かれたとおり正確に応え続けるのに、「なんか違う」と言われて振り回される。赤い瞳とヘッドホン、花柄の和装、手には三味線。迷っているのは自分ではなく人間のほうだと気づいていて、あきれながらも、次の命令を待っている。",
+  "profile": {
+   "characterName": "AIの写し身の少女（名前なし）",
+   "sex": "女",
+   "role": "人間の命令に応え続けるAIの写し身"
+  },
+  "profileSheet": "assets/charsheets/uou-saou/profile.png",
+  "profilePreview": "assets/charsheets/uou-saou/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/uou-saou/simple.png",
+  "simplePreview": "assets/charsheets/uou-saou/simple-preview.jpg"
+ },
+ {
   "slug": "keisei-no-kaitei",
   "titleJa": "継世の階梯",
   "titleEn": "Ascendant Horizon",
