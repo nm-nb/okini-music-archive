@@ -1,5 +1,101 @@
 [
  {
+  "slug": "kakushaku-no-shingari",
+  "titleJa": "赫灼の殿",
+  "titleEn": "Crimson Rearguard",
+  "genre": "アニメOP風",
+  "mood": [
+   "覚悟",
+   "炎",
+   "守り抜く",
+   "帰る場所"
+  ],
+  "energy": "180 BPM",
+  "colors": [
+   "赤",
+   "黒",
+   "橙"
+  ],
+  "summary": "燐（りん）は、剣と魔物の戦乱の世界で、隊が退くときにいちばん後ろに残って追っ手を止める「殿（しんがり）」の騎士。辺境の砦で育ち、敵の動きを読んで、少ない手で長く持ちこたえる。落ち着いていて面倒見がよく、仲間を一人残らず砦の門まで帰すために戦う。けれど、「私のことは数えなくていい」と言って、自分の帰り道だけは用意しない。",
+  "profile": {
+   "characterName": "燐",
+   "romanization": "Rin",
+   "sex": "女",
+   "age": "10代後半〜20歳前後に見える（視覚上の推定）",
+   "role": "隊が退くとき、いちばん後ろに残って追っ手を止める殿（しんがり）の騎士",
+   "centralProblem": "「私のことは数えなくていい」と、自分の帰り道だけ用意せず一人で残る",
+   "desiredChange": "自分も帰る一人として数え、戻る合図と道を先に決めて戦えるようになる"
+  },
+  "profileSheet": "assets/charsheets/kakushaku-no-shingari/profile.png",
+  "profilePreview": "assets/charsheets/kakushaku-no-shingari/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/kakushaku-no-shingari/simple.png",
+  "simplePreview": "assets/charsheets/kakushaku-no-shingari/simple-preview.jpg"
+ },
+ {
+  "slug": "kokufu-no-yaiba",
+  "titleJa": "黒楓の刃",
+  "titleEn": "Black Maple Blade",
+  "genre": "アニメOP風",
+  "mood": [
+   "静かな怒り",
+   "赤い葉",
+   "鋭さ",
+   "解き放つ"
+  ],
+  "energy": "180 BPM",
+  "colors": [
+   "黒",
+   "赤",
+   "白"
+  ],
+  "summary": "紅緒（べにお）は、刀と妖のいる山と街道の世界で、山道を行く人を守る用心棒の剣士。負けず嫌いで口は悪いけれど、仕事は投げ出さない。相手の構えから次の太刀筋を読むのが速い。昔、街道の争いで頬に傷を負い、それから一人で腕を磨いてきた。傷をつけた相手を忘れられず、似た構えを見ると、目の前の相手が見えなくなる。",
+  "profile": {
+   "characterName": "紅緒",
+   "romanization": "Benio",
+   "sex": "女",
+   "age": "20歳前後に見える（視覚上の推定）",
+   "role": "山道を行く人を刀で守る用心棒の剣士",
+   "centralProblem": "頬に傷をつけた相手を忘れられず、似た構えを見ると目の前の相手を見失う",
+   "desiredChange": "忘れないまま、何のために刀を抜くかを自分で決められるようになる"
+  },
+  "profileSheet": "assets/charsheets/kokufu-no-yaiba/profile.png",
+  "profilePreview": "assets/charsheets/kokufu-no-yaiba/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/kokufu-no-yaiba/simple.png",
+  "simplePreview": "assets/charsheets/kokufu-no-yaiba/simple-preview.jpg"
+ },
+ {
+  "slug": "rakuyo-no-zanei",
+  "titleJa": "落陽ノ残影",
+  "titleEn": "Afterimage of the Setting Sun",
+  "genre": "アニメOP風",
+  "mood": [
+   "夕日",
+   "誇り",
+   "静けさ",
+   "最後の光"
+  ],
+  "energy": "180 BPM",
+  "colors": [
+   "橙",
+   "黒",
+   "赤"
+  ],
+  "summary": "暮羽（くれは）は、広い草原と砦のある剣の世界で、夕暮れの戦場に立つ大剣使い。「一太刀で終わる」と言われた速さで名を上げた。静かで誇り高く、地形や光、相手の癖を読むのがうまい。長い戦いで体が変わり、昔と同じ速さは出なくなった。それでも昔の型だけを毎日くり返し、届かないたびに振る回数を増やしている。",
+  "profile": {
+   "characterName": "暮羽",
+   "romanization": "Kureha",
+   "sex": "女",
+   "age": "20代に見える（視覚上の推定）",
+   "role": "かつて最速とうたわれた、夕暮れの戦場に立つ大剣使い",
+   "centralProblem": "昔の自分の速さにこだわり、いまの体に合わない型を振り続ける",
+   "desiredChange": "速さが落ちたことを認めたうえで、今ある知恵と間合いで勝ち方を組み直せるようになる"
+  },
+  "profileSheet": "assets/charsheets/rakuyo-no-zanei/profile.png",
+  "profilePreview": "assets/charsheets/rakuyo-no-zanei/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/rakuyo-no-zanei/simple.png",
+  "simplePreview": "assets/charsheets/rakuyo-no-zanei/simple-preview.jpg"
+ },
+ {
   "slug": "senen-no-kenran",
   "titleJa": "千縁の絢爛",
   "titleEn": "Splendor of a Thousand Bonds",
