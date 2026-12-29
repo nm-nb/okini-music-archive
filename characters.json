@@ -1,5 +1,137 @@
 [
  {
+  "slug": "hanakanzashi-no-hibiki",
+  "titleJa": "花簪の響",
+  "titleEn": "Echo of the Flower Hairpin",
+  "genre": "和楽器ロック",
+  "mood": [
+   "静けさ",
+   "赤い太陽",
+   "余韻",
+   "最後の夜"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "赤",
+   "黒",
+   "深緑",
+   "白"
+  ],
+  "summary": "朱里（しゅり）は、怪異が出る街の古い演奏場に残り、エレキギターの音で怪異を遠ざける「音守り」。無口だけれど、まわりをよく見ていて、小さな音の変化を聞き分ける。行き場がなかったころ、演奏場の主人・絹江に音を教わり、赤い花の簪をもらった。助けられたことを言えないまま、いつも「なんでもない」と口を閉じてしまう。",
+  "profile": {
+   "characterName": "朱里",
+   "romanization": "Shuri",
+   "sex": "女",
+   "age": "10代後半〜20歳前後に見える（視覚上の推定）",
+   "role": "古い演奏場に残り、エレキギターの音で怪異を遠ざける音守り",
+   "centralProblem": "今さら感謝を口にすると重いと思われそうで、「なんでもない」と飲みこんでしまう",
+   "desiredChange": "うまく言えなくても、何をしてもらって、何が助かったかを相手に伝えられるようになる"
+  },
+  "profileSheet": "assets/charsheets/hanakanzashi-no-hibiki/profile.png",
+  "profilePreview": "assets/charsheets/hanakanzashi-no-hibiki/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/hanakanzashi-no-hibiki/simple.png",
+  "simplePreview": "assets/charsheets/hanakanzashi-no-hibiki/simple-preview.jpg"
+ },
+ {
+  "slug": "byakuran-no-towa",
+  "titleJa": "白蘭の永遠",
+  "titleEn": "Eternal White Orchid",
+  "genre": "和楽器ロック",
+  "mood": [
+   "青い光",
+   "舞う",
+   "はかなさ",
+   "熱い今"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "青紫",
+   "白",
+   "紺",
+   "赤"
+  ],
+  "summary": "蘭珠（らんじゅ）は、光の輪の中で三味線を鳴らし、夜の街に出る怪異を封じる結界の弾き手。人当たりはやわらかく、きれい好きで凝り性。一度聴いた音を細かく覚え、同じ響きを何度でも作れる。人も街もすぐに変わっていくから、せめて音だけは残したい。けれど夢中になるほど、毎晩聴きに来る友だち・灯里の様子に気づけなくなる。",
+  "profile": {
+   "characterName": "蘭珠",
+   "romanization": "Ranju",
+   "sex": "女",
+   "age": "10代後半〜20歳前後に見える（視覚上の推定）",
+   "role": "光の輪の中で音を鳴らし、夜の街に出る怪異を封じる結界の三味線弾き",
+   "centralProblem": "音をきれいに残すことに夢中で、目の前で聴いている人を見ていない",
+   "desiredChange": "残すことをいったんやめて、目の前の人と今の音を分け合えるようになる"
+  },
+  "profileSheet": "assets/charsheets/byakuran-no-towa/profile.png",
+  "profilePreview": "assets/charsheets/byakuran-no-towa/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/byakuran-no-towa/simple.png",
+  "simplePreview": "assets/charsheets/byakuran-no-towa/simple-preview.jpg"
+ },
+ {
+  "slug": "soshika-no-ito",
+  "titleJa": "相思華の弦",
+  "titleEn": "Strings of the Parted Lily",
+  "genre": "和楽器ロック",
+  "mood": [
+   "赤い花",
+   "会えない人",
+   "色気",
+   "燃える思い"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "赤",
+   "黒",
+   "白",
+   "金"
+  ],
+  "summary": "緋沙（ひさ）は、山あいの里で、赤い花が咲くあいだだけ目を覚まし、三味線で土手の境を守る季節の守り手。情が深くて強がりで、笑ってごまかすのがうまい。緑の葉の季節を守る青葉とは一度も会ったことがなく、弦と節だけでつながっている。返事がないと、相手の気持ちを悪いほうへ決めつけてしまう。",
+  "profile": {
+   "characterName": "緋沙",
+   "romanization": "Hisa",
+   "sex": "女",
+   "age": "20代前半に見える（視覚上の推定）",
+   "role": "赤い花が咲くあいだだけ目を覚まし、三味線で土手の境を守る季節の守り手",
+   "centralProblem": "返事がないと、相手にはもう忘れられたと決めつけてしまう",
+   "desiredChange": "決めつける前に確かめ、会えないままでもつながっていると信じられるようになる"
+  },
+  "profileSheet": "assets/charsheets/soshika-no-ito/profile.png",
+  "profilePreview": "assets/charsheets/soshika-no-ito/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/soshika-no-ito/simple.png",
+  "simplePreview": "assets/charsheets/soshika-no-ito/simple-preview.jpg"
+ },
+ {
+  "slug": "mizuhanada-no-chozo",
+  "titleJa": "水縹の彫像",
+  "titleEn": "Statue of Pale Azure",
+  "genre": "和楽器ロック",
+  "mood": [
+   "青空",
+   "静けさ",
+   "目を覚ます",
+   "飛び立つ"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "水色",
+   "赤",
+   "白",
+   "黒"
+  ],
+  "summary": "縹（はなだ）は、空の近い山の社を守るために作られた、心を持つ守り人形。ギターの音で魔を払う。体が丈夫で、音のずれを一つも聞きのがさない。「言われたとおりに守る、いい子」とほめられてきたので、何を聞かれても「どちらでもいい」と答える。社へ来る鳥と人の声が好きなことに、自分ではまだ気づいていない。",
+  "profile": {
+   "characterName": "縹",
+   "romanization": "Hanada",
+   "sex": "女",
+   "age": "10代後半に見える（視覚上の推定）",
+   "role": "社を守るために作られ、ギターの音で魔を払う、心を持つ守り人形",
+   "centralProblem": "自分の望みを持てば社に置いてもらえなくなると恐れ、「どちらでもいい」と答えて命令を待つ",
+   "desiredChange": "小さな「好き」と「いや」に気づき、自分で決めて動けるようになる"
+  },
+  "profileSheet": "assets/charsheets/mizuhanada-no-chozo/profile.png",
+  "profilePreview": "assets/charsheets/mizuhanada-no-chozo/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/mizuhanada-no-chozo/simple.png",
+  "simplePreview": "assets/charsheets/mizuhanada-no-chozo/simple-preview.jpg"
+ },
+ {
   "slug": "kakushaku-no-shingari",
   "titleJa": "赫灼の殿",
   "titleEn": "Crimson Rearguard",
