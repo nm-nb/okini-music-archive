@@ -1,5 +1,38 @@
 [
  {
+  "slug": "akatsuki-no-shippu",
+  "titleJa": "暁ノ疾風",
+  "titleEn": "Gale of Dawn",
+  "genre": "和楽器ロック",
+  "mood": [
+   "疾走",
+   "夜明け",
+   "不敵",
+   "仲間"
+  ],
+  "energy": "176 BPM",
+  "colors": [
+   "金",
+   "紫",
+   "紅",
+   "黒"
+  ],
+  "summary": "東雲 颯（しののめ そう）は、祭りの音が消えかけた和の街で、夜明け前の路地に立つ三味線の弾き手。口数は少なく、不敵に笑ってみせる。走りながらでも乱れない速弾きと、仲間の音を聴いて合わせる耳を持つ。けれど、名もない自分の一歩では何も変わらないと思い、走り出す前にいつも立ち止まる。尺八、箏、和太鼓の仲間と音を重ね、夜を越えて、祭囃子を街に取り戻そうとしている。",
+  "profile": {
+   "characterName": "東雲 颯",
+   "romanization": "Shinonome So",
+   "sex": "男",
+   "age": "20歳前後に見える（視覚上の推定）",
+   "role": "夜明け前の路地で三味線を鳴らす、名もない弾き手",
+   "centralProblem": "名もない自分の一歩では何も変わらないと思い、走り出す前に立ち止まってしまう",
+   "desiredChange": "弱さを置いて一歩を踏み出し、仲間と音を重ねて夜を越える"
+  },
+  "profileSheet": "assets/charsheets/akatsuki-no-shippu/profile.png",
+  "profilePreview": "assets/charsheets/akatsuki-no-shippu/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/akatsuki-no-shippu/simple.png",
+  "simplePreview": "assets/charsheets/akatsuki-no-shippu/simple-preview.jpg"
+ },
+ {
   "slug": "hanakanzashi-no-hibiki",
   "titleJa": "花簪の響",
   "titleEn": "Echo of the Flower Hairpin",
