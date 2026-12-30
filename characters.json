@@ -1,5 +1,38 @@
 [
  {
+  "slug": "gokusai-parade",
+  "titleJa": "極彩パレード",
+  "titleEn": "Prismatic Parade",
+  "genre": "アニメOP風",
+  "mood": [
+   "疾走",
+   "塗り替える",
+   "負けずぎらい",
+   "行進"
+  ],
+  "energy": "168 BPM",
+  "colors": [
+   "黄",
+   "マゼンタ",
+   "水色",
+   "黒"
+  ],
+  "summary": "鳴瀬 いろ（なるせ いろ）は、雨の止まない灰色の街で、4弦のベースをひとり鳴らす弾き手。負けずぎらいで口数は少なく、下手だと言われた日をずっと覚えている。外した音も引っこめず、背たけほどの大きな筆で色に変えて前へ出る。けれど本当は、うまく弾けない自分の音に自信がない。退屈が姿を変えた墨の大狼とぶつかり合い、相棒になって、灰色の街を丸ごと塗り替えていく。",
+  "profile": {
+   "characterName": "鳴瀬 いろ",
+   "romanization": "Naruse Iro",
+   "sex": "女",
+   "age": "10代後半に見える（視覚上の推定）",
+   "role": "灰色の街を音と色で塗り替える、ひとりのベース弾き",
+   "centralProblem": "うまく弾けない自分の音に自信がなく、下手だと言われた日を忘れられない",
+   "desiredChange": "外した音も自分の音として前へ出し、灰色の街を丸ごと塗り替える"
+  },
+  "profileSheet": "assets/charsheets/gokusai-parade/profile.png",
+  "profilePreview": "assets/charsheets/gokusai-parade/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/gokusai-parade/simple.png",
+  "simplePreview": "assets/charsheets/gokusai-parade/simple-preview.jpg"
+ },
+ {
   "slug": "akatsuki-no-shippu",
   "titleJa": "暁ノ疾風",
   "titleEn": "Gale of Dawn",
