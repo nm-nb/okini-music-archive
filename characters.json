@@ -66,6 +66,234 @@
   "simplePreview": "assets/charsheets/akatsuki-no-shippu/simple-preview.jpg"
  },
  {
+  "slug": "keikoku-anomaly",
+  "titleJa": "警告アノマリー",
+  "titleEn": "Warning Anomaly",
+  "genre": "アニメOP風",
+  "mood": [
+   "静かな圧",
+   "赤い灯",
+   "知らせる勇気"
+  ],
+  "energy": "180 BPM",
+  "colors": [
+   "黒",
+   "灰",
+   "白",
+   "赤"
+  ],
+  "summary": "硯（すずり）は、赤い円が空に出る夜、壁から生まれる墨の魔物を誰よりも早く感じ取る見張り役。街はずれの観測所で育ち、感知器を受けついだ。無口だけれど、まわりをよく見ている。一度だけ警告が外れて「大げさだ」と笑われてから、気配を感じても「なんでもない」と隠すようになった。",
+  "profile": {
+   "characterName": "硯",
+   "romanization": "Suzuri",
+   "sex": "女",
+   "age": "20代前半に見える（視覚上の推定）",
+   "role": "墨色の街の見張り役。頭の黒い感知器と胸の赤い灯で、魔物が出る前の気配を誰よりも早く感じ取る",
+   "centralProblem": "胸の灯が赤く光っても手で隠して「なんでもない」と言い、確かになるまで一人で見に行く",
+   "desiredChange": "どれくらい確かかを添えて、早く知らせられる"
+  },
+  "profileSheet": "assets/charsheets/keikoku-anomaly/profile.png",
+  "profilePreview": "assets/charsheets/keikoku-anomaly/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/keikoku-anomaly/simple.png",
+  "simplePreview": "assets/charsheets/keikoku-anomaly/simple-preview.jpg"
+ },
+ {
+  "slug": "koya-no-exceed",
+  "titleJa": "荒野のエクシード",
+  "titleEn": "Exceed the Wasteland",
+  "genre": "アニメOP風",
+  "mood": [
+   "夜明けの空",
+   "旅の続き",
+   "晴れやか"
+  ],
+  "energy": "180 BPM",
+  "colors": [
+   "黒",
+   "うす紫",
+   "桃",
+   "金"
+  ],
+  "summary": "伊吹（いぶき）は、子どものころに村の井戸を枯らされ、荒野を行く隊商に拾われて育った剣士。水を取り戻すために剣を覚え、十年かけて塔の王を倒した。風と地形を読むのが得意。けれど目的を果たしたあと、次に何をすればいいか分からず、岩の上から動けずにいる。",
+  "profile": {
+   "characterName": "伊吹",
+   "romanization": "Ibuki",
+   "sex": "女",
+   "age": "20代前半に見える（視覚上の推定）",
+   "role": "荒野を旅してきた剣士。長い旅の目的だった「塔の王」を倒したばかり",
+   "centralProblem": "毎朝がれきの岩に登り、もう来ない敵を見張り続ける。隊商に誘われても「まだ終わってない」と断る",
+   "desiredChange": "果たした目的を終わりではなく旅の一区切りと考え、覚えたことを持って次へ歩き出せる"
+  },
+  "profileSheet": "assets/charsheets/koya-no-exceed/profile.png",
+  "profilePreview": "assets/charsheets/koya-no-exceed/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/koya-no-exceed/simple.png",
+  "simplePreview": "assets/charsheets/koya-no-exceed/simple-preview.jpg"
+ },
+ {
+  "slug": "tsumetai-tesshin",
+  "titleJa": "冷たい鉄心",
+  "titleEn": "Cold Iron Heart",
+  "genre": "アニメOP風",
+  "mood": [
+   "青い光",
+   "涼しい顔",
+   "自分で決める"
+  ],
+  "energy": "180 BPM",
+  "colors": [
+   "青",
+   "白",
+   "紺",
+   "桃"
+  ],
+  "summary": "志乃（しの）は、機械の社を守る巫女。声で答えを教える大太刀「鉄心」を、祖母から受けついだ。すまして見えるけれど、実は考えこみやすい。鉄心の答えはいつも正しいので、何を聞かれても先に鉄心にたずね、自分で決めたことがほとんどない。",
+  "profile": {
+   "characterName": "志乃",
+   "romanization": "Shino",
+   "sex": "女",
+   "age": "20代前半に見える（視覚上の推定）",
+   "role": "機械の社を守る巫女。答えを声で教える大太刀「鉄心」の使い手",
+   "centralProblem": "何を聞かれても「鉄心、どうする？」と先に聞き、答えが出るまで一歩も動かない",
+   "desiredChange": "先に自分の答えを出し、道具の答えと比べて決められる"
+  },
+  "profileSheet": "assets/charsheets/tsumetai-tesshin/profile.png",
+  "profilePreview": "assets/charsheets/tsumetai-tesshin/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/tsumetai-tesshin/simple.png",
+  "simplePreview": "assets/charsheets/tsumetai-tesshin/simple-preview.jpg"
+ },
+ {
+  "slug": "fuson-naru-choritsu",
+  "titleJa": "不遜なる調律",
+  "titleEn": "Defiant Tuning",
+  "genre": "和楽器ロック",
+  "mood": [
+   "挑む目",
+   "青い空",
+   "生意気",
+   "自分の音"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "青緑",
+   "紺",
+   "赤",
+   "白"
+  ],
+  "summary": "ヒワ（ひわ）は、空に浮かぶ島の、嵐のいちばん強い岬に住む弾き手。片翼で生まれ、まっすぐ飛べなかった。青いエレキギターで嵐を鎮める。負けずぎらいで口は悪いけれど、面倒見はいい。自分を笑った弾き手たちを見返すために、ずっと弾いてきた。",
+  "profile": {
+   "characterName": "ヒワ",
+   "romanization": "Hiwa",
+   "sex": "女",
+   "age": "20代前半に見える（視覚上の推定）",
+   "role": "空の島の弾き手。片方だけの翼と青いエレキギターで、嵐を鎮める",
+   "centralProblem": "自分を笑った弾き手たちの曲を、もっと速く弾いて見せつけ、反応をうかがう。けなされた日はギターに触れない",
+   "desiredChange": "人の評価がなくても残る、自分が弾きたい理由と音で弾ける"
+  },
+  "profileSheet": "assets/charsheets/fuson-naru-choritsu/profile.png",
+  "profilePreview": "assets/charsheets/fuson-naru-choritsu/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/fuson-naru-choritsu/simple.png",
+  "simplePreview": "assets/charsheets/fuson-naru-choritsu/simple-preview.jpg"
+ },
+ {
+  "slug": "rasetsu-rancho",
+  "titleJa": "羅刹乱調",
+  "titleEn": "Rasetsu Wild Melody",
+  "genre": "和楽器ロック",
+  "mood": [
+   "雨の夜",
+   "赤い糸",
+   "鬼の面",
+   "隠した本音"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "黒",
+   "赤",
+   "金",
+   "青緑"
+  ],
+  "summary": "椿（つばき）は、雨の夜の街で、赤い鬼の面と三味線を使って怪異を鎮める弾き手。祭りの面を作る家で育ち、面をかぶると怪異が見える。愛想はいいけれど、本心は言わない。十年いっしょに稽古してきた友だち・琴葉をうらやましいと思った日は、面で顔を隠す。",
+  "profile": {
+   "characterName": "椿",
+   "romanization": "Tsubaki",
+   "sex": "女",
+   "age": "20代前半に見える（視覚上の推定）",
+   "role": "雨の夜の街で、赤い鬼の面と三味線を使って怪異を鎮める弾き手",
+   "centralProblem": "笑って「おめでとう」と言ったあと面をつけ、琴葉の音が聞こえる道をさけて一人で弾く",
+   "desiredChange": "うらやましさを、自分が何を欲しいのかの目印にして、相手に教わりに行ける"
+  },
+  "profileSheet": "assets/charsheets/rasetsu-rancho/profile.png",
+  "profilePreview": "assets/charsheets/rasetsu-rancho/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/rasetsu-rancho/simple.png",
+  "simplePreview": "assets/charsheets/rasetsu-rancho/simple-preview.jpg"
+ },
+ {
+  "slug": "omie-tsuzuri",
+  "titleJa": "大見得綴り",
+  "titleEn": "Chronicle of the Grand Pose",
+  "genre": "和楽器ロック",
+  "mood": [
+   "金と赤",
+   "正月の舞台",
+   "堂々",
+   "拍手"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "金",
+   "白",
+   "赤",
+   "黒"
+  ],
+  "summary": "菊乃（きくの）は、都の芝居小屋の看板を張る三味線弾き。旅芸人の両親と国じゅうを回って育ち、大風の夜、倒れた花形の代わりに舞台へ出て大当たりした。舞台では堂々としているのに、楽屋では落ち着かない。ほめられると、いつも「たまたまだよ」と笑って打ち消す。",
+  "profile": {
+   "characterName": "菊乃",
+   "romanization": "Kikuno",
+   "sex": "女",
+   "age": "20代前半に見える（視覚上の推定）",
+   "role": "都の芝居小屋の看板を張る三味線弾き。正月の舞台で荒ぶる神を鎮める",
+   "centralProblem": "ほめられるたび「たまたまだよ」と笑い、綴りの自分のページを白いままにする。不安を消すため、一人で新しい曲を次々足す",
+   "desiredChange": "自分がしたことを事実として見て、その力を頼りに舞台に立てる"
+  },
+  "profileSheet": "assets/charsheets/omie-tsuzuri/profile.png",
+  "profilePreview": "assets/charsheets/omie-tsuzuri/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/omie-tsuzuri/simple.png",
+  "simplePreview": "assets/charsheets/omie-tsuzuri/simple-preview.jpg"
+ },
+ {
+  "slug": "shukaku-distortion",
+  "titleJa": "朱角ディストーション",
+  "titleEn": "Vermilion Horn Distortion",
+  "genre": "和楽器ロック",
+  "mood": [
+   "爆音",
+   "いたずら",
+   "もみじ",
+   "相棒"
+  ],
+  "energy": "165 BPM",
+  "colors": [
+   "黒",
+   "赤",
+   "桃",
+   "水色"
+  ],
+  "summary": "鈴鹿（すずか）は、鬼の血を引くギター弾き。静かな山の里で「うるさい」と言われて育ち、好きなだけ音を出せる場所をさがして街へ下りてきた。にぎやかで、いたずら好き。人を笑わせるのは得意なのに、まじめな話になると、すぐ冗談にしてしまう。",
+  "profile": {
+   "characterName": "鈴鹿",
+   "romanization": "Suzuka",
+   "sex": "女",
+   "age": "20代前半に見える（視覚上の推定）",
+   "role": "鬼の血を引くギター弾き。爆音で、音を食べる怪異を追い払う",
+   "centralProblem": "大和が「もう叩けないかもしれない」と言うと、「またまた、昨日も寝坊しただけでしょ」と笑わせて話を終わらせる",
+   "desiredChange": "笑わせる前に、相手の話を最後まで聞ける"
+  },
+  "profileSheet": "assets/charsheets/shukaku-distortion/profile.png",
+  "profilePreview": "assets/charsheets/shukaku-distortion/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/shukaku-distortion/simple.png",
+  "simplePreview": "assets/charsheets/shukaku-distortion/simple-preview.jpg"
+ },
+ {
   "slug": "hanakanzashi-no-hibiki",
   "titleJa": "花簪の響",
   "titleEn": "Echo of the Flower Hairpin",
