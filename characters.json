@@ -1,5 +1,38 @@
 [
  {
+  "slug": "gale-of-dawn",
+  "titleJa": "ついてこれる？",
+  "titleEn": "Gale of Dawn",
+  "genre": "和楽器ロック",
+  "mood": [
+   "疾走",
+   "不敵",
+   "相棒",
+   "夜明け"
+  ],
+  "energy": "180 BPM",
+  "colors": [
+   "赤",
+   "金",
+   "紺",
+   "青"
+  ],
+  "summary": "ミアは、オーストラリアの港町ブルームの船具工房で働く、黒い三味線の弾き手。身軽で足が速く、思い立ったらすぐ走る。八歳の時、浜に流れ着いた木箱の中で、壊れた三味線と小さな神獣コマに出会い、破れた皮を船の帆布と真鍮の線で自分で直した。覚悟を決める時は、ひもをきつく結び直す。こわい時ほど、ニッと笑って「ついてこれる？」と言ってみせる。",
+  "profile": {
+   "characterName": "ミア",
+   "romanization": "Mia",
+   "sex": "女",
+   "age": "18歳",
+   "role": "相棒の狛犬と駆ける、船具工房の三味線弾き",
+   "centralProblem": "いつもいっしょの相棒コマと離れて、ひとりになるのがこわい",
+   "desiredChange": "こわさを笑い飛ばして、コマのために夜明けまで走りぬく"
+  },
+  "profileSheet": "assets/charsheets/gale-of-dawn/profile.png",
+  "profilePreview": "assets/charsheets/gale-of-dawn/profile-preview.jpg",
+  "simpleSheet": "assets/charsheets/gale-of-dawn/simple.png",
+  "simplePreview": "assets/charsheets/gale-of-dawn/simple-preview.jpg"
+ },
+ {
   "slug": "gokusai-parade",
   "titleJa": "極彩パレード",
   "titleEn": "Prismatic Parade",
